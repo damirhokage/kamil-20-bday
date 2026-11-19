@@ -1,0 +1,1854 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Камилю — 20 лет. Тёплая страница-поздравление к дню рождения. 05.12.2006 — 05.12.2026.">
+  <title>Камиль — 20 лет</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23121212'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-size='34' font-weight='900' fill='%23ff4726' text-anchor='middle'%3EК%3C/text%3E%3C/svg%3E">
+  <style>
+html{scroll-behavior:auto;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+:root{
+  --black:#121212;
+  --white:#d8d8d8;
+  --orange:#ff4726;
+  --gray:#6b6b6b;
+  --gray-dark:#1b1b1b;
+  --line:rgba(216,216,216,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--white);overflow-x:hidden;line-height:1.2;width:100%;-webkit-tap-highlight-color:transparent}
+body.is-loading{overflow:hidden}
+img{display:block;max-width:100%}
+video,canvas{max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.display{font-family:"Arial Black",Impact,Haettenschweiler,"Segoe UI Black",sans-serif;letter-spacing:-0.03em;line-height:.9;text-transform:uppercase}
+.orange{color:var(--orange)}
+.container{width:100%;max-width:1680px;margin:0 auto;padding:0 clamp(18px,3vw,60px)}
+.p{font-size:clamp(16px,1.2vw,23px);line-height:1.35;letter-spacing:-0.03em}
+.sub{font-size:clamp(42px,6.2vw,118px);line-height:.9}
+
+/* Preloader */
+.preloader{position:fixed;inset:0;z-index:9999;background:var(--black);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:clamp(20px,3vw,60px);gap:10px;transition:opacity .8s ease,visibility 0s .8s}
+.preloader.is-done{opacity:0;visibility:hidden;pointer-events:none}
+.preloader__label{font-size:clamp(14px,1.2vw,23px);letter-spacing:-0.03em;color:var(--gray)}
+.preloader__percent{font-size:clamp(72px,15vw,300px);line-height:1;color:var(--orange);font-family:"Arial Black",Impact,Haettenschweiler,"Segoe UI Black",sans-serif;letter-spacing:-0.04em}
+
+/* Hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,60px) 0;position:relative;overflow:hidden}
+.hero__top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;color:var(--gray);font-size:clamp(13px,1vw,18px);letter-spacing:-0.02em}
+.hero__center{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:6vh 0}
+.hero__name{font-size:clamp(64px,18vw,360px);color:var(--orange);line-height:.82;margin-left:-0.04em}
+.hero__name .word{display:inline-block;overflow:hidden;vertical-align:top}
+.hero__name .ch{display:inline-block;transform:translateY(110%);filter:blur(12px);opacity:0}
+.hero__row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:18px clamp(18px,3vw,50px);margin-top:clamp(10px,2vw,24px)}
+.hero__badge{font-size:clamp(52px,9vw,170px);color:var(--white);line-height:.85}
+.hero__meta{max-width:560px}
+.hero__fullname{font-size:clamp(18px,1.8vw,30px);font-weight:700;letter-spacing:-0.02em;margin-bottom:6px}
+.hero__date{font-size:clamp(14px,1.1vw,20px);color:var(--gray);letter-spacing:.04em}
+.hero__slogan{margin-top:18px;font-size:clamp(18px,1.6vw,28px);line-height:1.2;color:var(--white);max-width:34ch}
+.hero__slogan em{color:var(--orange);font-style:normal}
+.hero__nick{margin-top:10px;color:var(--gray);font-size:clamp(13px,1vw,18px);letter-spacing:.08em;text-transform:uppercase}
+.hero__bottom{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}
+.hero__hint{color:var(--gray);font-size:clamp(13px,1vw,18px);max-width:36ch}
+.hero__scroll{color:var(--gray);font-size:clamp(13px,1vw,18px);justify-self:end}
+.hero__actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border:1px solid var(--line);font-size:14px;letter-spacing:.02em;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn--fill{background:var(--orange);color:var(--black);border-color:var(--orange);font-weight:700}
+.btn:hover{border-color:var(--orange);color:var(--orange)}
+.btn--fill:hover{background:#ff6145;color:var(--black)}
+.hi{opacity:0;filter:blur(10px);transform:translateY(18px)}
+
+/* Birthday intro + fireworks */
+.bday-intro{position:fixed;inset:0;z-index:10050;background:#121212;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity 1s ease,visibility 0s 1s}
+.bday-intro.is-done{opacity:0;visibility:hidden;pointer-events:none}
+.bday-intro canvas{position:absolute;inset:0;width:100%;height:100%}
+.bday-intro__inner{position:relative;z-index:2;text-align:center;padding:24px;max-width:1100px}
+.bday-intro__pre{color:var(--gray);font-size:clamp(14px,1.2vw,20px);letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.bday-intro__title{font-size:clamp(34px,6.5vw,110px);color:var(--white);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.bday-intro__title span{color:var(--orange);display:inline-block}
+.bday-intro__sub{margin-top:18px;color:var(--gray);font-size:clamp(16px,1.4vw,24px)}
+.bday-intro__hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);color:#555;font-size:13px;letter-spacing:.08em;text-transform:uppercase;z-index:2}
+
+/* Name scrolls left with attached photos (sasavot iamgleb-style) */
+.iamgleb{height:480vh;position:relative;overflow:visible}
+.iamgleb__sticky{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.iamgleb__track{position:relative;display:flex;align-items:center;width:max-content;will-change:transform;padding:0 15vw;backface-visibility:hidden;transform:translateZ(0)}
+.iamgleb__line{font-size:clamp(56px,14vw,380px);letter-spacing:-0.03em;line-height:.9;white-space:nowrap;color:var(--white);position:relative;z-index:2}
+.iamgleb__line .orange{color:var(--orange)}
+.ig{position:absolute;margin:0;z-index:3;filter:drop-shadow(0 18px 40px rgba(0,0,0,.55));will-change:transform,opacity;transition:opacity .6s ease,transform .6s ease}
+.ig img{display:block;width:100%;height:auto;border:4px solid #1e1e1e;background:#111}
+.ig1{top:-18vh;left:18%;width:clamp(110px,13vw,220px);transform:rotate(-6deg)}
+.ig2{bottom:-16vh;left:32%;width:clamp(100px,12vw,200px);transform:rotate(5deg)}
+.ig3{top:-20vh;left:48%;width:clamp(120px,14vw,230px);transform:rotate(4deg)}
+.ig4{bottom:-18vh;left:62%;width:clamp(110px,13vw,210px);transform:rotate(-5deg)}
+.ig5{top:-16vh;left:74%;width:clamp(100px,12vw,200px);transform:rotate(6deg)}
+.ig6{bottom:-14vh;left:86%;width:clamp(110px,13vw,210px);transform:rotate(-4deg)}
+.ig7{top:-12vh;left:96%;width:clamp(90px,11vw,190px);transform:rotate(3deg)}
+
+/* Music button */
+.music-btn{position:fixed;right:14px;bottom:14px;right:max(14px, env(safe-area-inset-right, 14px));bottom:max(14px, env(safe-area-inset-bottom, 14px));z-index:1200;padding:10px 14px;border:1px solid var(--line);background:rgba(18,18,18,.72);color:var(--white);font-size:13px;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.music-btn:hover,.music-btn[aria-pressed="true"]{border-color:var(--orange);color:var(--orange)}
+
+/* Media (photo/video for text) */
+.moments{background:var(--black);color:var(--white)}
+.media-grid{display:grid;gap:clamp(28px,5vw,70px);margin-top:34px}
+.media-card{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,50px);align-items:center}
+.media-card.reverse .media-card__text{order:2}
+.media-card.reverse .media-card__fig{order:1}
+.media-card__tag{color:var(--orange);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.media-card__title{font-size:clamp(28px,3.5vw,56px);color:var(--white);margin-bottom:12px;line-height:.95}
+.media-card__text p{font-size:clamp(16px,1.25vw,22px);color:var(--gray);line-height:1.45}
+.media-card__fig{margin:0;position:relative;overflow:hidden;background:#111;border:1px solid var(--line)}
+.media-card__fig img,.media-card__fig video{width:100%;height:auto;display:block}
+.media-card__fig video{max-height:70vh;object-fit:cover;background:#000}
+.media-badge{position:absolute;left:14px;bottom:14px;background:rgba(18,18,18,.75);color:#fff;border:1px solid rgba(255,255,255,.2);padding:6px 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+@media(max-width:900px){
+  .media-card,.media-card.reverse{grid-template-columns:1fr}
+  .media-card.reverse .media-card__text,.media-card.reverse .media-card__fig{order:initial}
+  .iamgleb{height:420vh}
+  .iamgleb__line{font-size:clamp(56px,18vw,220px)}
+  .ig{width:clamp(90px,22vw,150px)!important}
+}
+@media(max-width:640px){
+  .iamgleb{height:380vh}
+  .ig4,.ig6,.ig7{display:none}
+}
+
+
+
+
+/* Timeline: birthdays by year */
+.timeline .sec__lead{margin-bottom:18px}
+.tl-year{margin-top:clamp(40px,6vw,90px)}
+.tl-year__head{display:grid;grid-template-columns:auto 1fr;gap:clamp(14px,2.5vw,28px);align-items:end;margin-bottom:18px}
+.tl-year__num{font-size:clamp(54px,9vw,140px);line-height:.82;color:var(--orange);letter-spacing:-.03em}
+.tl-year__title{font-size:clamp(22px,2.6vw,44px);color:var(--white);line-height:1}
+.tl-year__sub{margin-top:8px;color:var(--gray);font-size:clamp(14px,1.1vw,18px);max-width:42ch}
+.tl-grid{display:grid;gap:clamp(12px,1.6vw,22px);grid-template-columns:repeat(12,minmax(0,1fr))}
+.tl-card{position:relative;min-width:0;will-change:transform,opacity,clip-path}
+.tl-card--photo{grid-column:span 4}
+.tl-card--video{grid-column:span 6}
+.tl-shot,.tl-frame{display:block;width:100%;height:100%}
+.tl-shot{padding:0;margin:0;border:0;background:none;text-align:inherit;cursor:pointer;position:relative;overflow:hidden}
+.tl-frame{position:relative;overflow:hidden;background:#0f0f0f;border:1px solid #262626}
+.tl-frame img,.tl-frame video{width:100%;height:100%;display:block;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .6s ease}
+.tl-card--photo .tl-frame{aspect-ratio:4/5}
+.tl-card--photo .tl-frame img{filter:saturate(.98) contrast(1.02)}
+.tl-card--video .tl-frame{aspect-ratio:auto;max-height:none;background:#0b0b0b}
+.tl-card--video .tl-frame video{width:100%;height:auto;max-height:min(78vh,760px);object-fit:contain;background:#0b0b0b}
+.tl-card--video .media-card__cap,.tl-card .media-card__cap{color:var(--gray);font-size:13px;letter-spacing:.04em}
+.tl-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,rgba(255,255,255,.08) 45%,transparent 70%);transform:translateX(-120%);transition:transform .9s ease;pointer-events:none}
+.tl-card--photo:hover .tl-shot::after{transform:translateX(120%)}
+.tl-card--photo:hover .tl-frame img{transform:scale(1.045);filter:saturate(1.05) contrast(1.03)}
+.tl-grid--2024 .tl-card--video{grid-column:span 6}
+.tl-grid--2024 .tl-card--photo{grid-column:span 4}
+
+/* Secret 2026 (glitched) */
+.tl-year--2026 .tl-year__num{color:#fff;text-shadow:0 0 24px rgba(255,71,38,.35)}
+.tl-secret{position:relative;margin-top:18px;min-height:clamp(360px,55vw,640px);display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #2a2a2a;background:radial-gradient(120% 120% at 50% 40%, #1b1b1b 0%, #121212 55%, #0c0c0c 100%);isolation:isolate}
+.tl-secret--glitch{border-color:rgba(255,71,38,.25);box-shadow:0 0 0 1px rgba(255,71,38,.08) inset,0 30px 80px rgba(0,0,0,.5)}
+.tl-secret__inner{position:relative;z-index:5;text-align:center;padding:clamp(24px,4vw,48px);max-width:720px}
+.tl-secret__year{font-size:clamp(22px,3vw,40px);color:var(--gray);letter-spacing:.2em}
+.tl-secret__q{font-size:clamp(64px,11vw,180px);line-height:.85;color:var(--white);margin-top:6px;letter-spacing:.08em;text-shadow:0 0 30px rgba(255,71,38,.25),0 0 60px rgba(255,71,38,.12)}
+.tl-secret__text{margin:14px auto 0;color:var(--gray);font-size:clamp(15px,1.2vw,20px);max-width:40ch}
+.tl-secret__hint{margin-top:18px;display:inline-block;color:var(--orange);font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.95}
+.tl-secret__glow{position:absolute;inset:-20%;background:radial-gradient(circle at 50% 50%, rgba(255,71,38,.26) 0%, rgba(255,71,38,.08) 30%, transparent 60%);filter:blur(30px);z-index:1;animation:tlGlow 4s ease-in-out infinite alternate}
+.tl-secret__scan{position:absolute;left:-20%;right:-20%;top:-40%;height:35%;background:linear-gradient(to bottom, transparent, rgba(255,71,38,.12), rgba(255,255,255,.05), transparent);z-index:2;transform:translateY(0);animation:tlScan 3.8s linear infinite;mix-blend-mode:screen}
+.tl-secret__ring{position:absolute;width:min(70vmin,520px);height:min(70vmin,520px);border:1px solid rgba(255,71,38,.35);border-radius:50%;z-index:1;box-shadow:0 0 0 1px rgba(255,71,38,.1) inset,0 0 40px rgba(255,71,38,.12);animation:tlRing 7s linear infinite}
+.tl-secret__ring::before,.tl-secret__ring::after{content:"";position:absolute;inset:12%;border:1px dashed rgba(216,216,216,.22);border-radius:50%}
+.tl-secret__ring::after{inset:26%;border-style:solid;border-color:rgba(255,71,38,.18)}
+.tl-secret__noise{position:absolute;inset:-50%;z-index:3;pointer-events:none;opacity:.08;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0,rgba(255,255,255,.12) 1px,transparent 1px,transparent 3px),repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0,rgba(255,255,255,.06) 1px,transparent 1px,transparent 4px);mix-blend-mode:overlay;animation:tlNoise 0.8s steps(2) infinite}
+.tl-secret__marks{position:absolute;inset:0;z-index:4;pointer-events:none}
+.tl-secret__marks .tl-q{position:absolute;font-family:inherit;font-weight:900;font-size:clamp(28px,5vw,72px);color:rgba(216,216,216,.22);text-shadow:0 0 18px rgba(255,71,38,.18);animation:tlFloat 6s ease-in-out infinite}
+.tl-secret__marks .tl-q:nth-child(1){top:10%;left:12%;animation-duration:6.5s;animation-delay:-1s}
+.tl-secret__marks .tl-q:nth-child(2){top:18%;right:14%;animation-duration:7.5s;animation-delay:-2.2s;font-size:clamp(22px,4vw,54px)}
+.tl-secret__marks .tl-q:nth-child(3){bottom:22%;left:10%;animation-duration:8s;animation-delay:-3.1s}
+.tl-secret__marks .tl-q:nth-child(4){bottom:14%;right:12%;animation-duration:6.8s;animation-delay:-.8s;font-size:clamp(34px,6vw,84px);color:rgba(255,71,38,.28)}
+.tl-secret__marks .tl-q:nth-child(5){top:46%;left:6%;animation-duration:7.2s;animation-delay:-4s;font-size:clamp(20px,3.2vw,44px)}
+.tl-secret__marks .tl-q:nth-child(6){top:42%;right:6%;animation-duration:8.4s;animation-delay:-2.8s}
+.tl-secret__marks .tl-q:nth-child(7){top:8%;left:46%;animation-duration:9s;animation-delay:-5s;font-size:clamp(18px,3vw,40px);color:rgba(255,71,38,.22)}
+/* Glitch text */
+.glitch{position:relative;display:inline-block}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;opacity:.8}
+.glitch::before{color:#00fff9;z-index:-1;animation:glitchShift1 2.2s infinite linear alternate-reverse}
+.glitch::after{color:#ff2a6d;z-index:-2;animation:glitchShift2 1.8s infinite linear alternate-reverse}
+.glitch--sm::before,.glitch--sm::after{opacity:.55}
+.tl-secret--glitch .tl-secret__q{animation:glitchJitter 3s infinite steps(1,end)}
+@keyframes tlGlow{0%{transform:scale(1) translateY(0);opacity:.7}100%{transform:scale(1.08) translateY(-2%);opacity:1}}
+@keyframes tlScan{0%{transform:translateY(-20%)}100%{transform:translateY(340%)}}
+@keyframes tlRing{0%{transform:rotate(0deg) scale(1)}50%{transform:rotate(180deg) scale(1.02)}100%{transform:rotate(360deg) scale(1)}}
+@keyframes tlFloat{0%,100%{transform:translateY(0) rotate(0deg);opacity:.5}50%{transform:translateY(-14px) rotate(4deg);opacity:.9}}
+@keyframes tlNoise{0%{transform:translate(0,0)}10%{transform:translate(-2%,1%)}20%{transform:translate(1%,-1%)}30%{transform:translate(-1%,2%)}40%{transform:translate(2%,0)}50%{transform:translate(-1%,-2%)}60%{transform:translate(2%,1%)}70%{transform:translate(0,-1%)}80%{transform:translate(-2%,2%)}90%{transform:translate(1%,1%)}100%{transform:translate(0,0)}}
+@keyframes glitchShift1{0%{clip-path:inset(80% 0 0 0);transform:translate(-2px,-1px)}10%{clip-path:inset(10% 0 70% 0);transform:translate(2px,1px)}20%{clip-path:inset(50% 0 20% 0);transform:translate(-1px,0)}30%{clip-path:inset(0 0 85% 0);transform:translate(1px,-1px)}40%{clip-path:inset(30% 0 40% 0);transform:translate(-2px,1px)}50%{clip-path:inset(70% 0 5% 0);transform:translate(2px,0)}60%{clip-path:inset(15% 0 60% 0);transform:translate(-1px,1px)}70%{clip-path:inset(60% 0 15% 0);transform:translate(1px,-1px)}80%{clip-path:inset(5% 0 75% 0);transform:translate(-2px,0)}90%{clip-path:inset(40% 0 30% 0);transform:translate(2px,1px)}100%{clip-path:inset(85% 0 0 0);transform:translate(0,0)}}
+@keyframes glitchShift2{0%{clip-path:inset(0 0 85% 0);transform:translate(2px,1px)}10%{clip-path:inset(60% 0 10% 0);transform:translate(-2px,-1px)}20%{clip-path:inset(20% 0 55% 0);transform:translate(1px,1px)}30%{clip-path:inset(75% 0 5% 0);transform:translate(-1px,0)}40%{clip-path:inset(35% 0 35% 0);transform:translate(2px,-1px)}50%{clip-path:inset(5% 0 70% 0);transform:translate(-2px,1px)}60%{clip-path:inset(55% 0 20% 0);transform:translate(1px,0)}70%{clip-path:inset(10% 0 60% 0);transform:translate(-1px,-1px)}80%{clip-path:inset(70% 0 10% 0);transform:translate(2px,0)}90%{clip-path:inset(25% 0 45% 0);transform:translate(-2px,1px)}100%{clip-path:inset(90% 0 0 0);transform:translate(0,0)}}
+@keyframes glitchJitter{0%,100%{transform:translate(0,0) skew(0deg);filter:none}92%{transform:translate(0,0) skew(0deg);filter:none}93%{transform:translate(-2px,1px) skew(-1deg);filter:hue-rotate(10deg)}94%{transform:translate(2px,-1px) skew(1deg);filter:hue-rotate(-10deg)}95%{transform:translate(-1px,0) skew(0deg);filter:none}96%{transform:translate(1px,1px) skew(1deg);filter:contrast(1.2)}97%{transform:translate(0,0) skew(0deg);filter:none}}
+
+@media(max-width:900px){
+  .tl-card--photo{grid-column:span 6}
+  .tl-card--video{grid-column:1 / -1}
+  .tl-grid--2024 .tl-card--photo{grid-column:span 6}
+  .tl-grid--2024 .tl-card--video{grid-column:1 / -1}
+  .tl-year__head{grid-template-columns:1fr;gap:8px;align-items:start}
+  .tl-year__num{line-height:.9}
+}
+@media(max-width:640px){
+  .tl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tl-card--photo,.tl-card--video{grid-column:auto}
+  .tl-card--video{grid-column:1 / -1}
+  .tl-grid--2024 .tl-card--photo{grid-column:auto}
+  .tl-grid--2024 .tl-card--video{grid-column:1 / -1}
+  .tl-secret{min-height:360px}
+}
+
+
+/* Sections */
+.sec{padding:clamp(70px,12vw,200px) 0;position:relative}
+.sec--white{background:var(--white);color:var(--black)}
+.sec--white .gray{color:#555}
+.sec--black{background:var(--black);color:var(--white)}
+.sec__label{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:18px}
+.sec__title{font-size:clamp(44px,7vw,130px);color:var(--orange);margin-bottom:22px}
+.sec__lead{max-width:900px;font-size:clamp(18px,1.5vw,28px);line-height:1.3;letter-spacing:-0.02em}
+.sec--white .sec__title{color:var(--orange)}
+
+/* Intro facts */
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,70px);margin-top:clamp(28px,4vw,50px);align-items:start}
+.intro-copy{font-size:clamp(18px,1.4vw,26px);line-height:1.45;color:var(--white)}
+.intro-copy strong{color:var(--orange);font-weight:700}
+.facts{display:grid;gap:14px}
+.fact{border:1px solid var(--line);padding:20px 22px;background:rgba(255,255,255,.02)}
+.fact__t{font-size:clamp(20px,2vw,30px);color:var(--orange);margin-bottom:6px}
+.fact__d{font-size:clamp(14px,1.05vw,18px);color:var(--gray);line-height:1.4}
+
+
+/* Big horizontal strip */
+.hscroll{height:520vh;position:relative;background:var(--black);overflow:hidden}
+.hscroll__sticky{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.hscroll__track{white-space:nowrap;font-size:clamp(64px,14vw,260px);color:var(--orange);will-change:transform;padding-left:8vw}
+.hscroll__track span{padding-right:.35em}
+
+/* Rows / lists */
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(20px,4vw,60px);margin-top:30px}
+.row{padding:26px 0;border-top:1px solid rgba(18,18,18,.18);display:grid;grid-template-columns:42px 1fr;gap:4px 14px}
+.sec--black .row{border-top-color:var(--line)}
+.row__n{font-size:13px;color:var(--orange);padding-top:8px}
+.row__t{font-size:clamp(20px,2.2vw,34px);line-height:1}
+.row__d{grid-column:2;font-size:clamp(15px,1.1vw,19px);color:#555;line-height:1.4;margin-top:4px}
+.sec--black .row__d{color:var(--gray)}
+
+/* Ach cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.card{border:1px solid var(--line);padding:26px;background:rgba(255,255,255,.02)}
+.card__tag{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.card__t{font-size:clamp(22px,2.4vw,40px);line-height:1;color:var(--white);margin-bottom:10px}
+.card__d{font-size:clamp(14px,1.05vw,18px);color:var(--gray);line-height:1.45}
+
+/* Photos: 3D fly-through gallery */
+.shot__btn{display:block;width:100%;text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.fly{height:5400vh;position:relative;padding:0;background:var(--black);overflow:visible}
+.fly__sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:2000px}
+.fly__ui{position:absolute;top:clamp(16px,3vw,40px);left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;pointer-events:none;padding:0 clamp(18px,3vw,60px)}
+.fly__hint{color:var(--gray);font-size:clamp(13px,1vw,18px);letter-spacing:-0.02em;margin:0;text-align:right}
+.fly__stage{position:absolute;inset:0;transform-style:preserve-3d}
+.fly__item{position:absolute;top:50%;left:50%;width:clamp(220px,46vw,860px);margin:0;transform:translate(-50%,-50%);transform-style:preserve-3d;will-change:transform,opacity,filter}
+.fly__btn{display:block;width:100%}
+.fly__frame{display:block;position:relative;overflow:hidden;background:#0e0e0e;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.fly__frame img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain;background:#0a0a0a}
+.fly__cap{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;font-size:clamp(12px,1vw,16px);color:var(--gray);text-align:center}
+.fly__num{color:var(--orange);font-size:12px;letter-spacing:.12em;min-width:2ch}
+.fly__item.is-missing .fly__frame{aspect-ratio:4/5;display:grid;place-items:center}
+.fly__item.is-missing .fly__frame::after{content:"Фото недоступно";color:var(--gray);font-size:14px}
+.fly__item.is-missing img{display:none}
+
+/* Wish */
+.wish{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,80px);align-items:start}
+.wish__text p{font-size:clamp(17px,1.35vw,24px);line-height:1.5;color:#333;margin-bottom:16px}
+.wish__sign{margin-top:18px;color:var(--black);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+
+/* Marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;background:var(--black)}
+.marquee__inner{display:flex;width:max-content;animation:mar 22s linear infinite}
+.marquee__inner span{font-size:clamp(28px,5vw,80px);color:var(--orange);padding-right:.5em;white-space:nowrap}
+@keyframes mar{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Finale: vibey end */
+.finale{position:relative;overflow:hidden;padding:clamp(80px,12vw,180px) 0;background:#0b0b0b;isolation:isolate}
+.finale__bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.finale__orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;mix-blend-mode:screen}
+.finale__orb--1{width:min(60vw,520px);height:min(60vw,520px);left:-10%;top:-10%;background:radial-gradient(circle, rgba(255,71,38,.55), rgba(255,71,38,0) 70%);animation:finOrb1 12s ease-in-out infinite alternate}
+.finale__orb--2{width:min(50vw,460px);height:min(50vw,460px);right:-8%;bottom:-10%;background:radial-gradient(circle, rgba(255,140,90,.4), rgba(255,71,38,0) 70%);animation:finOrb2 14s ease-in-out infinite alternate}
+.finale__orb--3{width:min(40vw,360px);height:min(40vw,360px);left:35%;top:30%;background:radial-gradient(circle, rgba(255,255,255,.12), rgba(255,255,255,0) 70%);animation:finOrb3 10s ease-in-out infinite alternate}
+.finale__grid{position:absolute;inset:-20%;background-image:linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);background-size:60px 60px;transform:perspective(600px) rotateX(55deg) translateY(10%);opacity:.25;mask-image:radial-gradient(ellipse at center, #000 20%, transparent 70%);-webkit-mask-image:radial-gradient(ellipse at center, #000 20%, transparent 70%)}
+.finale__noise{position:absolute;inset:-50%;opacity:.06;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0,rgba(255,255,255,.12) 1px,transparent 1px,transparent 3px);mix-blend-mode:overlay;animation:tlNoise 1.2s steps(2) infinite}
+.finale__inner{position:relative;z-index:2}
+.finale__label{color:var(--orange)}
+.finale__title{font-size:clamp(42px,8.5vw,150px);line-height:.88;letter-spacing:-.03em;color:var(--white);margin-top:8px}
+.fin-line{display:block;overflow:hidden}
+.fin-word{display:inline-block;will-change:transform,opacity,filter}
+.fin-word--o{color:var(--orange);text-shadow:0 0 30px rgba(255,71,38,.25)}
+.finale__text{max-width:760px;margin-top:clamp(22px,3vw,40px);font-size:clamp(17px,1.35vw,24px);line-height:1.55;color:#d6d6d6}
+.finale__text p{margin:0 0 14px}
+.finale__text strong{color:#fff;font-weight:700}
+.finale__actions{margin-top:clamp(28px,4vw,48px)}
+.secret-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(255,71,38,.45);background:rgba(255,71,38,.08);color:var(--white);cursor:pointer;overflow:hidden;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;text-align:left}
+.secret-btn:hover{transform:translateY(-2px) scale(1.01);border-color:rgba(255,71,38,.8);box-shadow:0 20px 60px rgba(255,71,38,.18)}
+.secret-btn__glow{position:absolute;inset:-30%;background:radial-gradient(circle at 30% 30%, rgba(255,71,38,.35), transparent 55%);filter:blur(20px);opacity:.8;transition:opacity .4s ease;animation:glowPulse 3s ease-in-out infinite}
+.secret-btn__txt{position:relative;z-index:1;display:grid;gap:4px;padding:18px 22px 18px 20px}
+.secret-btn__tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange)}
+.secret-btn__title{font-size:clamp(22px,2.4vw,36px);line-height:1;color:#fff}
+.secret-btn__sub{font-size:14px;color:var(--gray)}
+@keyframes finOrb1{0%{transform:translate(0,0) scale(1)}100%{transform:translate(8%,12%) scale(1.08)}}
+@keyframes finOrb2{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-10%,-8%) scale(1.1)}}
+@keyframes finOrb3{0%{transform:translate(0,0) scale(1);opacity:.35}100%{transform:translate(-6%,8%) scale(1.15);opacity:.6}}
+
+/* Secret modal */
+.secret-modal{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s}
+.secret-modal[hidden]{display:none}
+.secret-modal.is-open{opacity:1;visibility:visible;transition:opacity .3s ease}
+.secret-modal__backdrop{position:absolute;inset:0;background:rgba(0,0,0,.86);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.secret-modal__panel{position:relative;z-index:1;width:min(760px,100%);max-height:90vh;overflow:auto;background:#121212;border:1px solid #2a2a2a;box-shadow:0 30px 100px rgba(0,0,0,.6),0 0 0 1px rgba(255,71,38,.08) inset}
+.secret-modal__x{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border:1px solid #333;background:rgba(18,18,18,.8);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.secret-modal__x:hover{border-color:var(--orange);color:var(--orange)}
+.secret-gate,.secret-content{padding:clamp(22px,4vw,40px)}
+.secret-gate__tag,.secret-content__tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.secret-gate__title,.secret-content__title{font-size:clamp(28px,4vw,54px);color:#fff;line-height:.95;margin-bottom:10px}
+.secret-gate__text,.secret-content__text{color:var(--gray);font-size:16px;line-height:1.5;max-width:52ch}
+.secret-form{margin-top:18px}
+.secret-form__label{display:block;font-size:13px;color:#cfcfcf;margin-bottom:8px}
+.secret-form__row{display:flex;gap:10px;flex-wrap:wrap}
+.secret-form__input{flex:1 1 220px;min-width:0;padding:14px 14px;border:1px solid #333;background:#0f0f0f;color:#fff;font-size:16px;outline:none}
+.secret-form__input:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,71,38,.15)}
+.secret-form__btn{padding:14px 18px;border:1px solid var(--orange);background:var(--orange);color:#121212;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;cursor:pointer}
+.secret-form__btn:hover{background:#ff5a3a}
+.secret-msg{min-height:1.4em;margin-top:10px;font-size:14px;color:#ffb4a6}
+.secret-msg.is-ok{color:#9fe29f}
+.secret-content__head{margin-bottom:16px}
+.secret-video-wrap{border:1px solid #2a2a2a;background:#000}
+.secret-video{display:block;width:100%;max-height:70vh;background:#000}
+.secret-modal.shake .secret-modal__panel{animation:shake .45s ease}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+@media(max-width:640px){.secret-form__row{flex-direction:column}.secret-form__btn{width:100%}}
+
+
+/* Footer */
+.footer{padding:28px 0 40px;color:var(--gray);font-size:14px}
+.footer__in{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.footer a:hover{color:var(--orange)}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.94);display:grid;place-items:center;padding:16px;padding:max(16px, env(safe-area-inset-top, 16px)) max(16px, env(safe-area-inset-right, 16px)) max(16px, env(safe-area-inset-bottom, 16px)) max(16px, env(safe-area-inset-left, 16px));opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+.lightbox.is-open{opacity:1;visibility:visible;transition:opacity .25s}
+.lb-stage{margin:0;max-width:min(1200px,94vw);display:grid;gap:12px;justify-items:center}
+.lb-img{max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;background:#111}
+.lb-cap{color:var(--white);font-size:15px;text-align:center}
+.lb-x,.lb-nav{position:absolute;width:48px;height:48px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;transition:background .2s,border-color .2s}
+.lb-x:hover,.lb-nav:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
+.lb-x{top:18px;right:18px;font-size:28px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+.lb-progress{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);width:min(420px,60vw);height:2px;background:rgba(255,255,255,.18)}
+.lb-progress span{display:block;height:100%;background:var(--orange);transform-origin:left;transform:scaleX(.05)}
+@media(max-width:700px){.lb-prev{left:8px}.lb-next{right:8px}.lb-x{top:10px;right:10px}}
+
+/* Reveal base states (animated by GSAP/IO fallback) */
+.reveal{opacity:0;transform:translateY(50px);filter:blur(10px)}
+.reveal.is-in{opacity:1;transform:none;filter:blur(0);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1),filter 1s cubic-bezier(.22,1,.36,1)}
+.split-line{display:block;overflow:hidden}
+.split-line .i{display:block;transform:translateY(115%)}
+.split-line.in .i{transform:translateY(0);transition:transform 1s cubic-bezier(.22,1,.36,1)}
+
+/* Responsive */
+@media(max-width:980px){
+  .intro-grid,.wish{grid-template-columns:1fr}
+  .rows{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .shot--3,.shot--4,.shot--5,.shot--6,.shot--7,.shot--8{grid-column:span 6}
+  .shot--off,.shot--off2{margin-top:0}
+  .hero__bottom{grid-template-columns:1fr}
+  .hero__scroll{justify-self:start}
+}
+@media(max-width:640px){
+  .hscroll{height:380vh}
+  .hero__name{font-size:clamp(46px,17vw,140px);margin-left:-0.02em}
+}
+
+/* Reduced motion */
+@media(max-width:480px){
+  .hero__name{font-size:clamp(42px,16vw,120px)}
+  .hero__top{flex-direction:column;gap:8px;align-items:flex-start}
+  .hero__center{padding:4vh 0}
+  .hero__actions{flex-direction:column;align-items:stretch}
+  .hero__actions .btn{justify-content:center;width:100%}
+  .bday-intro__title{font-size:clamp(28px,8vw,64px)}
+  .bday-intro__hint{bottom:16px;font-size:11px;letter-spacing:.06em;padding:0 14px;text-align:center}
+  .fly{height:4200vh}
+  .sec{padding:clamp(56px,14vw,120px) 0}
+  .marquee__inner span{font-size:clamp(24px,7vw,48px)}
+  .hscroll__track{font-size:clamp(48px,13vw,140px)}
+  .lightbox{padding:14px;padding:max(14px, env(safe-area-inset-top, 14px)) max(14px, env(safe-area-inset-right, 14px)) max(14px, env(safe-area-inset-bottom, 14px)) max(14px, env(safe-area-inset-left, 14px))}
+  .lb-stage{max-width:96vw}
+  .lb-img{max-height:78vh}
+  .wish__text p{font-size:clamp(16px,4.2vw,20px)}
+  .finale__text p{font-size:clamp(16px,4.2vw,20px)}
+}
+@media(max-width:360px){
+  .hero__name{font-size:clamp(38px,15.5vw,100px)}
+  .container{padding:0 14px}
+  .sec__title{font-size:clamp(28px,10vw,56px)}
+  .tl-year__num{font-size:clamp(42px,16vw,90px)}
+  .fly{height:3800vh}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .finale__orb,.finale__noise,.secret-btn__glow{animation:none!important}
+  .bday-intro{display:none!important}
+  .tl-secret__glow,.tl-secret__scan,.tl-secret__ring,.tl-secret__marks .tl-q,.tl-secret__q,.tl-secret__noise,.glitch::before,.glitch::after,.tl-secret--glitch .tl-secret__q{animation:none!important}
+  .reveal,.hi,.ig{opacity:1!important;transform:none!important;filter:none!important}
+  .hero__name .ch{opacity:1!important;transform:none!important;filter:none!important}
+  .split-line .i{transform:none!important}
+  .marquee__inner{animation:none!important}
+  .iamgleb{height:auto!important}
+  .iamgleb__sticky{position:relative!important;height:auto!important;overflow:visible!important}
+  .iamgleb__track{transform:none!important;flex-wrap:wrap;justify-content:center;gap:16px;padding:40px 20px;width:100%!important}
+  .iamgleb__line{white-space:normal;text-align:center;width:100%;font-size:clamp(42px,12vw,120px);margin-bottom:10px}
+  .ig{position:relative!important;top:auto!important;left:auto!important;bottom:auto!important;right:auto!important;transform:none!important;width:clamp(120px,28vw,200px)!important;opacity:1!important}
+
+  .fly{height:auto!important}
+  .fly__sticky{position:relative!important;height:auto!important;overflow:visible!important;perspective:none!important}
+  .fly__stage{position:relative!important;display:grid!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important;gap:20px!important;padding:120px 20px 40px!important;transform-style:flat!important}
+  .fly__item{position:relative!important;top:auto!important;left:auto!important;width:auto!important;opacity:1!important;transform:none!important;filter:none!important}
+}
+  .tl-card,.tl-year__head,.tl-secret{opacity:1!important;transform:none!important;filter:none!important}
+  .tl-secret__glow,.tl-secret__scan,.tl-secret__ring,.tl-secret__marks .tl-q,.tl-secret__q,.tl-secret__noise,.glitch::before,.glitch::after,.tl-secret--glitch .tl-secret__q{animation:none!important}
+  .tl-frame img,.tl-frame video{transform:none!important}
+  .tl-shot::after{display:none!important}
+  </style>
+  <noscript><style>
+.bday-intro{display:none!important}.reveal,.hi,.ig{opacity:1!important;transform:none!important;filter:none!important}.hero__name .ch{opacity:1!important;transform:none!important;filter:none!important}.split-line .i{transform:none!important}.fly{height:auto!important}.fly__sticky{position:relative!important;height:auto!important;overflow:visible!important;perspective:none!important}.fly__stage{position:relative!important;display:grid!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important;gap:20px!important;padding:120px 20px 40px!important;transform-style:flat!important}.fly__item{position:relative!important;top:auto!important;left:auto!important;width:auto!important;opacity:1!important;transform:none!important;filter:none!important}.preloader{display:none!important}body{overflow:auto!important}.tl-card,.tl-year__head,.tl-secret{opacity:1!important;transform:none!important;filter:none!important}.tl-secret__glow,.tl-secret__scan,.tl-secret__ring,.tl-secret__marks .tl-q,.tl-secret__q,.tl-secret__noise,.glitch::before,.glitch::after,.tl-secret--glitch .tl-secret__q{animation:none!important}.tl-frame img,.tl-frame video{transform:none!important}.fin-line,.fin-word,.finale__text,.finale__actions,.finale__label{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}</style></noscript>
+</head>
+<body class="is-loading">
+  <!-- Birthday intro -->
+  <div class="bday-intro" id="bday-intro" aria-label="Поздравление">
+    <canvas id="fw-canvas" aria-hidden="true"></canvas>
+    <div class="bday-intro__inner">
+      <p class="bday-intro__pre">05.12.2026 · тебе 20</p>
+      <h2 class="bday-intro__title display">С днём рождения,<br><span>Камиль Хабибуллин!</span></h2>
+      <p class="bday-intro__sub">Двадцатка — это твой путь, твой характер и куча тёплых историй рядом</p>
+    </div>
+    <div class="bday-intro__hint" aria-hidden="true">листай или тапни — там дальше красиво</div>
+  </div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__label">Собираем вайб...</div>
+    <div class="preloader__percent display" id="preloader-percent">0%</div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero sec sec--black" id="top">
+    <div class="container" style="display:flex;flex-direction:column;min-height:100svh;justify-content:space-between;">
+      <div class="hero__top hi" data-hi>
+        <div>Камиль · 20 · 2026</div>
+        <div>05.12.2006 — 05.12.2026</div>
+      </div>
+      <div class="hero__center">
+        <h1 class="hero__name display" aria-label="Камиль">
+          <span class="word"><span class="ch">К</span><span class="ch">А</span><span class="ch">М</span><span class="ch">И</span><span class="ch">Л</span><span class="ch">Ь</span></span>
+        </h1>
+        <div class="hero__row">
+          <div class="hero__badge display hi" data-hi>20</div>
+          <div class="hero__meta">
+            <p class="hero__fullname hi" data-hi>Хабибуллин Камиль Рушатович</p>
+            <p class="hero__date hi" data-hi>05.12.2006 — 05.12.2026</p>
+            <p class="hero__slogan hi" data-hi>Двадцать лет — <em>свой путь, свой характер и история, которая только набирает обороты.</em></p>
+            <p class="hero__nick hi" data-hi>Кемл · Хабиб · Нефор</p>
+            <div class="hero__actions hi" data-hi>
+              <a class="btn btn--fill" href="#gallery">Залететь в галерею</a>
+              <a class="btn" href="#about">Чуть ближе про тебя</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__bottom">
+        <p class="hero__hint hi" data-hi>Тёплая страница про тебя: про путь, характер, людей рядом и моменты, которые греют.</p>
+        <p class="hero__scroll hi" data-hi>Листай вниз, будет красиво ↓</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Имя уходит влево при скролле, фотки прикреплены (как на sasavot) -->
+  <section class="iamgleb sec--black" id="letters" aria-label="Поздравительная композиция">
+    <div class="iamgleb__sticky">
+      <div class="iamgleb__track" id="iamgleb-track">
+        <div class="iamgleb__line display"><span class="orange">КАМИЛЬ</span> ХАБИБУЛЛИН</div>
+        <figure class="ig ig1"><img src="images/swap-01.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="ig ig2"><img src="images/swap-02.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="ig ig3"><img src="images/swap-03.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="ig ig4"><img src="images/swap-04.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="ig ig5"><img src="images/swap-05.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="ig ig6"><img src="images/swap-06.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="ig ig7"><img src="images/swap-07.jpg" alt="Фото Камиля" width="960" height="1280" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- About / 20 лет -->
+    <section class="sec sec--black" id="about">
+      <div class="container">
+        <div class="sec__label reveal">01 · Возраст</div>
+        <h2 class="sec__title display reveal"><span class="split-line"><span class="i">20 лет — это...</span></span></h2>
+        <p class="sec__lead reveal" style="color:var(--gray)">Возраст, когда за спиной уже свой путь и тёплые воспоминания — а впереди ещё больше движухи, роста и хороших дней.</p>
+        <div class="intro-grid">
+          <p class="intro-copy reveal">Двадцать лет — это тёплые моменты, свои люди рядом, характер и дорога, которую ты проходишь по-своему. Работа, любимые дела и дни, наполненные смыслом — всё это часть твоей истории, живой и настоящей. Много важного уже позади, но, честно, самое крутое ещё впереди.</p>
+          <div class="facts">
+            <article class="fact reveal"><h3 class="fact__t display">Дело</h3><p class="fact__d">Работа и ответственность, к которым он относится по-взрослому.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">Тёплые моменты</h3><p class="fact__d">Дни, наполненные смехом, спокойствием и тем особенным настроением, которое хочется беречь.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">Свет впереди</h3><p class="fact__d">Пусть каждый новый шаг приносит радость, вдохновение и добрые поводы улыбаться.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">20 лет</h3><p class="fact__d">Новая глава, полная тепла, возможностей и хороших моментов.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея: 3D-пролистывание в глубину (как на sasavot) -->
+        <section class="fly sec sec--black" id="gallery" aria-label="Фотогалерея">
+      <div class="fly__sticky">
+        <div class="fly__ui">
+          <div class="sec__label" style="margin:0">03 · Галерея</div>
+          <p class="fly__hint">Листай вниз — лови моменты, тут каждый кадр со своим вайбом</p>
+        </div>
+        <div class="fly__stage" id="fly-stage">
+          <figure class="fly__item" id="photo-01" data-shot="1">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 1" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-01.jpg" alt="Фото 1" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">01</span>Чистый кайф в одном кадре.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="2">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 2" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-02.jpg" alt="Фото 2" width="591" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">02</span>Тот самый момент, когда всё на своём месте.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="3">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 3" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-03.jpg" alt="Фото 3" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">03</span>Улыбка, от которой теплее.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="4">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 4" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-04.jpg" alt="Фото 4" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">04</span>Своя атмосфера, свой вайб.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="5">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 5" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-05.jpg" alt="Фото 5" width="960" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">05</span>День, который хочется пересматривать.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="6">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 6" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-06.jpg" alt="Фото 6" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">06</span>Просто живой и настоящий кадр.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="7">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 7" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-07.jpg" alt="Фото 7" width="936" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">07</span>Тут и характер, и настроение.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="8">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 8" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-08.jpg" alt="Фото 8" width="591" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">08</span>Момент рядом со своими.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="9">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 9" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-09.jpg" alt="Фото 9" width="949" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">09</span>Лёгкость, которую чувствуешь даже через фото.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="10">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 10" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-10.jpg" alt="Фото 10" width="1024" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">10</span>Кадр, в котором есть душа.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="11">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 11" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-11.jpg" alt="Фото 11" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">11</span>Тёплая память, которая греет.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="12">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 12" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-12.jpg" alt="Фото 12" width="960" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">12</span>Настроение — огонь, спокойно.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="13">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 13" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-13.jpg" alt="Фото 13" width="949" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">13</span>Такой момент не забывается.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="14">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 14" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-14.jpg" alt="Фото 14" width="371" height="639" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">14</span>Спокойствие и уверенность в одном кадре.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="15">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 15" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-15.jpg" alt="Фото 15" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">15</span>Движение, жизнь и эмоции.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="16">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 16" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-16.jpg" alt="Фото 16" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">16</span>Светлый день, хорошие мысли.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="17">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 17" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-17.jpg" alt="Фото 17" width="1280" height="591" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">17</span>Когда рядом своя компания — это ценность.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="18">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 18" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-18.jpg" alt="Фото 18" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">18</span>Кадр, который говорит сам за себя.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="19">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 19" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-19.jpg" alt="Фото 19" width="1280" height="591" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">19</span>Тепло этого мгновения.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="20">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 20" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-20.jpg" alt="Фото 20" width="720" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">20</span>Улыбка в стиле «всё по кайфу».</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="21">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 21" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-21.jpg" alt="Фото 21" width="961" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">21</span>Свой ритм, свой путь.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="22">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 22" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-22.jpg" alt="Фото 22" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">22</span>Момент, полный жизни.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="23">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 23" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-23.jpg" alt="Фото 23" width="308" height="278" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">23</span>Просто и по-настоящему.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="24">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 24" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-24.jpg" alt="Фото 24" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">24</span>Дорогое воспоминание без лишних слов.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="25">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 25" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-25.jpg" alt="Фото 25" width="591" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">25</span>Характер видно сразу.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="26">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 26" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-26.jpg" alt="Фото 26" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">26</span>Атмосфера, в которой хочется остаться.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="27">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 27" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-27.jpg" alt="Фото 27" width="576" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">27</span>День, когда всё сложилось.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="28">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 28" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-28.jpg" alt="Фото 28" width="575" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">28</span>Искренний момент, как он есть.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="29">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 29" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-29.jpg" alt="Фото 29" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">29</span>Тот самый свет в глазах.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="30">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 30" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-30.jpg" alt="Фото 30" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">30</span>Живой кадр, живые эмоции.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="31">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 31" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-31.jpg" alt="Фото 31" width="949" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">31</span>Маленькая история в одном фото.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="32">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 32" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-32.jpg" alt="Фото 32" width="1280" height="577" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">32</span>Спокойный момент для души.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="33">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 33" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-33.jpg" alt="Фото 33" width="2560" height="1920" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">33</span>Эмоции, которые остаются надолго.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="34">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 34" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-34.jpg" alt="Фото 34" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">34</span>Хороший день — лучшая память.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="35">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 35" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-35.jpg" alt="Фото 35" width="275" height="245" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">35</span>Тёплый взгляд, тёплый вайб.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="36">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 36" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-36.jpg" alt="Фото 36" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">36</span>Кадр, который приятно поймать взглядом.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="37">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 37" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-37.jpg" alt="Фото 37" width="961" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">37</span>Настроение этого дня — топ.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="38">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 38" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-38.jpg" alt="Фото 38" width="961" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">38</span>Просто быть собой — и этого хватает.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="39">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 39" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-39.jpg" alt="Фото 39" width="959" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">39</span>Светлое воспоминание на долгую память.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="40">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 40" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-40.jpg" alt="Фото 40" width="960" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">40</span>Момент с теплом внутри.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="41">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 41" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-41.jpg" alt="Фото 41" width="1022" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">41</span>Улыбка, которая говорит лучше слов.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="42">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 42" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-42.jpg" alt="Фото 42" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">42</span>Живое настроение, живой момент.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="43">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 43" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-43.jpg" alt="Фото 43" width="1280" height="591" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">43</span>День, полный впечатлений.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="44">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 44" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-44.jpg" alt="Фото 44" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">44</span>Тихий, но очень тёплый кадр.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="45">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 45" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-45.jpg" alt="Фото 45" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">45</span>Сильный и настоящий момент.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="46">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 46" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-46.jpg" alt="Фото 46" width="961" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">46</span>Память, к которой хочется возвращаться.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="47">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 47" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-47.jpg" alt="Фото 47" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">47</span>Атмосфера своего человека.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="48">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 48" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-48.jpg" alt="Фото 48" width="1280" height="960" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">48</span>Кадр про жизнь, как она есть.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="49">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 49" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-49.jpg" alt="Фото 49" width="591" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">49</span>Ещё один тёплый кусочек истории.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="50">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 50" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-50.jpg" alt="Фото 50" width="1920" height="2560" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">50</span>Момент, который остаётся с тобой.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="51">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 51" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-51.jpg" alt="Фото 51" width="959" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">51</span>Свой вайб, своя история.</span>
+            </button>
+          </figure>
+          <figure class="fly__item" data-shot="52">
+            <button class="shot__btn fly__btn" type="button" aria-label="Открыть фото 52" aria-haspopup="dialog">
+              <span class="fly__frame"><img src="images/gallery-fly-52.jpg" alt="Фото 52" width="949" height="1280" decoding="async" loading="lazy" fetchpriority="low" onerror="this.closest('.fly__item').classList.add('is-missing')"></span>
+              <span class="fly__cap"><span class="fly__num">52</span>Кадр, от которого на душе спокойно.</span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+<!-- Horizontal big text -->
+    <section class="hscroll" aria-hidden="true">
+      <div class="hscroll__sticky">
+        <div class="hscroll__track display" id="hscroll-track"><span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span><span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span><span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span></div>
+      </div>
+    </section>
+
+    <!-- Character -->
+    <section class="sec sec--white" id="character">
+      <div class="container">
+        <div class="sec__label reveal" style="color:#c43b1a">02 · Характер</div>
+        <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Он какой</span></span></h2>
+        <p class="sec__lead reveal gray">То, что в тебе чувствуется рядом — и за что тебя реально ценят.</p>
+        <div class="rows">
+          <article class="row reveal"><span class="row__n">01</span><h3 class="row__t display">Идёт своим путём</h3><p class="row__d">Работа и своё дело — про ответственность, характер и взросление.</p></article>
+          <article class="row reveal"><span class="row__n">02</span><h3 class="row__t display">Ценит хорошие моменты</h3><p class="row__d">Умеешь ловить кайф от простых вещей, отдыха и моментов, которые потом приятно вспоминать.</p></article>
+          <article class="row reveal"><span class="row__n">03</span><h3 class="row__t display">Растёт и движется дальше</h3><p class="row__d">Шаг за шагом, без лишнего шума — но уверенно и по-своему. И это круто.</p></article>
+          <article class="row reveal"><span class="row__n">04</span><h3 class="row__t display">Остаётся собой</h3><p class="row__d">С душой, теплом и уважением к людям и делу. Такой вайб дорогого стоит.</p></article>
+        </div>
+      </div>
+    </section>
+
+<!-- Achievements -->
+    <section class="sec sec--black" id="achievements">
+      <div class="container">
+        <div class="sec__label reveal">03 · Достижения</div>
+        <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Есть чем гордиться</span></span></h2>
+        <p class="sec__lead reveal" style="color:var(--gray)">Важные шаги, свой путь и новая глава — есть чем гордиться, правда.</p>
+        <div class="cards">
+          <article class="card reveal"><span class="card__tag">Тепло</span><h3 class="card__t display">Светлые моменты</h3><p class="card__d">Те самые маленькие и большие радости, от которых день становится теплее, а память — добрее.</p></article>
+          <article class="card reveal"><span class="card__tag">Путь</span><h3 class="card__t display">Свой характер</h3><p class="card__d">Ответственность, характер и умение держать слово — за это тебя реально уважают.</p></article>
+          <article class="card reveal"><span class="card__tag">2026</span><h3 class="card__t display">20 лет</h3><p class="card__d">Двадцатка — тёплая новая глава. Впереди ещё столько всего светлого, настоящего и твоего.</p></article>
+        </div>
+      </div>
+    </section>
+
+<!-- Моменты: фото/видео для текста -->
+        <section class="sec sec--black moments" id="moments">
+      <div class="container">
+        <div class="sec__label reveal">04 · Моменты</div>
+        <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Кадры и слова</span></span></h2>
+        <p class="sec__lead reveal" style="color:var(--gray)">Живые кадры и тёплые слова — моменты, в которых остаётся настроение, смех и память.</p>
+        <div class="media-grid">
+          <article class="media-card reveal">
+            <div class="media-card__text">
+              <div class="media-card__tag">Видео</div>
+              <h3 class="media-card__title display">Живой момент</h3>
+              <p>В движении и улыбках больше настоящего, чем в любых словах. Такие моменты хранят тепло и тот самый вайб, к которому хочется возвращаться.</p>
+            </div>
+            <figure class="media-card__fig">
+              <video class="reveal-video" src="images/moments-new-01.mp4" playsinline muted loop controls preload="metadata" aria-label="Видео-момент 1"></video>
+            </figure>
+          </article>
+          <article class="media-card reveal reverse">
+            <div class="media-card__text">
+              <div class="media-card__tag">Видео</div>
+              <h3 class="media-card__title display">Тёплые воспоминания</h3>
+              <p>Кадры, в которых чувствуется жизнь, свет и искренние эмоции. Пусть таких тёплых моментов будет только больше — и почаще.</p>
+            </div>
+            <figure class="media-card__fig">
+              <video class="reveal-video" src="images/moments-new-02.mp4" playsinline muted loop controls preload="metadata" aria-label="Видео-момент 2"></video>
+            </figure>
+          </article>
+          <article class="media-card reveal">
+            <div class="media-card__text">
+              <div class="media-card__tag">Видео</div>
+              <h3 class="media-card__title display">Слова, которые остаются</h3>
+              <p>Есть моменты, которые говорят сами за себя — о характере, настроении и времени, которое хочется беречь. Короче, это про тебя и твой вайб.</p>
+            </div>
+            <figure class="media-card__fig">
+              <video class="reveal-video" src="images/moments-new-03.mp4" playsinline muted loop controls preload="metadata" aria-label="Видео-момент 3"></video>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Хронология: дни рождения по годам -->
+            <section class="sec sec--black timeline" id="timeline">
+      <div class="container">
+        <div class="sec__label reveal">05 · Хронология</div>
+        <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Дни рождения по годам</span></span></h2>
+        <p class="sec__lead reveal" style="color:var(--gray)">Тёплые кадры разных лет, живые воспоминания и всё то доброе, что ещё впереди.</p>
+
+        <div class="tl-year tl-year--2024">
+          <div class="tl-year__head reveal">
+            <div class="tl-year__num display">2024</div>
+            <div class="tl-year__meta">
+              <h3 class="tl-year__title display">День рождения · 2024</h3>
+              <p class="tl-year__sub">Живые эмоции, улыбки и кадры того самого дня — чистый кайф вспоминать.</p>
+            </div>
+          </div>
+          <div class="tl-grid tl-grid--2024">
+            <figure class="tl-card tl-card--video">
+              <div class="tl-frame tl-frame--video">
+                <video class="reveal-video tl-video" playsinline muted loop controls preload="metadata" aria-label="Видео с дня рождения 2024">
+                  <source src="images/dr2024-01.mp4" type="video/mp4">
+                </video>
+              </div>
+              <figcaption class="media-card__cap" style="margin-top:10px">Видео с дня рождения · 2024</figcaption>
+            </figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-02.jpg" alt="День рождения 2024 — момент 1" width="960" height="1280" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-03.jpg" alt="День рождения 2024 — момент 2" width="959" height="1280" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-04.jpg" alt="День рождения 2024 — момент 3" width="722" height="1280" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-05.jpg" alt="День рождения 2024 — момент 4" width="960" height="1280" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--video">
+              <div class="tl-frame tl-frame--video">
+                <video class="reveal-video tl-video" playsinline muted loop controls preload="metadata" aria-label="Видео с дня рождения 2024">
+                  <source src="images/dr2024-06.mp4" type="video/mp4">
+                </video>
+              </div>
+              <figcaption class="media-card__cap" style="margin-top:10px">Видео с дня рождения · 2024</figcaption>
+            </figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-07.png" alt="День рождения 2024 — момент 5" width="685" height="513" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-08.png" alt="День рождения 2024 — момент 6" width="866" height="647" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-09.png" alt="День рождения 2024 — момент 7" width="665" height="735" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-10.png" alt="День рождения 2024 — момент 8" width="703" height="903" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2024" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2024-11.png" alt="День рождения 2024 — момент 9" width="672" height="812" loading="lazy" decoding="async"></span></button></figure>
+          </div>
+        </div>
+
+        <div class="tl-year tl-year--2025">
+          <div class="tl-year__head reveal">
+            <div class="tl-year__num display">2025</div>
+            <div class="tl-year__meta">
+              <h3 class="tl-year__title display">День рождения · 2025</h3>
+              <p class="tl-year__sub">Яркие кадры, настроение и тёплые моменты — всё, как надо.</p>
+            </div>
+          </div>
+          <div class="tl-grid tl-grid--2025">
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-01.jpg" alt="День рождения 2025 — момент 1" width="960" height="1280" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-02.png" alt="День рождения 2025 — момент 2" width="702" height="773" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-03.png" alt="День рождения 2025 — момент 3" width="699" height="799" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-04.png" alt="День рождения 2025 — момент 4" width="675" height="729" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-05.png" alt="День рождения 2025 — момент 5" width="692" height="756" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-06.png" alt="День рождения 2025 — момент 6" width="866" height="631" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-07.png" alt="День рождения 2025 — момент 7" width="702" height="777" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-08.png" alt="День рождения 2025 — момент 8" width="706" height="743" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-09.png" alt="День рождения 2025 — момент 9" width="873" height="649" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-10.png" alt="День рождения 2025 — момент 10" width="700" height="625" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-11.png" alt="День рождения 2025 — момент 11" width="591" height="602" loading="lazy" decoding="async"></span></button></figure>
+            <figure class="tl-card tl-card--photo" data-shot-tl><button class="shot__btn tl-shot" type="button" aria-label="Открыть фото 2025" aria-haspopup="dialog"><span class="tl-frame"><img src="images/dr2025-12.png" alt="День рождения 2025 — момент 12" width="540" height="644" loading="lazy" decoding="async"></span></button></figure>
+          </div>
+        </div>
+
+        <div class="tl-year tl-year--secret tl-year--2026">
+          <div class="tl-year__head reveal">
+            <div class="tl-year__num display glitch" data-text="2026">2026</div>
+            <div class="tl-year__meta">
+              <h3 class="tl-year__title display glitch glitch--sm" data-text="Секретная глава">Секретная глава</h3>
+              <p class="tl-year__sub">Тут пока секретный уровень. Но чувствуется — будет мощно.</p>
+            </div>
+          </div>
+          <div class="tl-secret tl-secret--glitch reveal" aria-label="Секрет 2026">
+            <div class="tl-secret__glow" aria-hidden="true"></div>
+            <div class="tl-secret__scan" aria-hidden="true"></div>
+            <div class="tl-secret__ring" aria-hidden="true"></div>
+            <div class="tl-secret__noise" aria-hidden="true"></div>
+            <div class="tl-secret__marks" aria-hidden="true">
+              <span class="tl-q">?</span><span class="tl-q">?</span><span class="tl-q">?</span><span class="tl-q">?</span><span class="tl-q">?</span><span class="tl-q">?</span><span class="tl-q">?</span>
+            </div>
+            <div class="tl-secret__inner">
+              <div class="tl-secret__year display glitch glitch--sm" data-text="2026">2026</div>
+              <div class="tl-secret__q display glitch" data-text="???">???</div>
+              <p class="tl-secret__text">Секретная глава ещё пишется. Новые люди, смех, движ и истории — всё впереди, и это будет круто.</p>
+              <div class="tl-secret__hint"><span class="glitch" data-text="скоро откроется">скоро откроется</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Wish -->
+    <section class="sec sec--white" id="wish">
+      <div class="container">
+        <div class="wish">
+          <div>
+            <div class="sec__label reveal" style="color:#c43b1a">06 · Пожелание</div>
+            <h2 class="sec__title display reveal" style="font-size:clamp(44px,6vw,110px)"><span class="split-line"><span class="i">С 20-летием,</span></span><span class="split-line"><span class="i">Камиль, браза!</span></span></h2>
+          </div>
+          <div class="wish__text reveal">
+            <p>Камиль, с двадцаткой тебя! Пусть этот год принесёт тебе много тепла, спокойствия и уверенности в себе. Пусть рядом будут свои люди, будет повод улыбаться почаще и всегда найдётся сила двигаться к тому, что тебе по-настоящему важно.</p>
+            <p>Желаем тебе лёгких дней, добрых людей вокруг, движухи в кайф и моментов, от которых на душе тепло. Оставайся таким же настоящим — с днём рождения, брат!</p>
+            <p class="wish__sign">— твои люди</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finale: vibey end + secret -->
+    <section class="sec sec--black finale" id="finale">
+      <div class="finale__bg" aria-hidden="true">
+        <div class="finale__orb finale__orb--1"></div>
+        <div class="finale__orb finale__orb--2"></div>
+        <div class="finale__orb finale__orb--3"></div>
+        <div class="finale__grid"></div>
+        <div class="finale__noise"></div>
+      </div>
+      <div class="container finale__inner">
+        <div class="sec__label finale__label reveal">07 · От души</div>
+        <h2 class="finale__title display">
+          <span class="fin-line reveal"><span class="fin-word">МНОГОЕ</span> <span class="fin-word fin-word--o">ОСТАЛОСЬ</span></span>
+          <span class="fin-line reveal"><span class="fin-word">ЗА</span> <span class="fin-word">КАДРАМИ</span></span>
+          <span class="fin-line reveal"><span class="fin-word">И</span> <span class="fin-word fin-word--o">ВИДЕО</span></span>
+        </h2>
+        <div class="finale__text reveal">
+          <p>Многое осталось за фотками и видео — смех до утра, разговоры по душам, мелочи и моменты, которые не влезут ни в одну ленту. И в этом весь кайф: самое настоящее живёт не только в кадрах, а в людях и ощущениях рядом.</p>
+          <p>С днём рождения! С 20-летием тебя — пусть впереди будет море тепла, движухи в кайф, своих людей рядом и поводов улыбаться каждый день. Ты реально красава, и всё самое лучшее у тебя ещё только начинается.</p>
+        </div>
+        <div class="finale__actions reveal">
+          <button class="secret-btn" id="secret-open" type="button" aria-haspopup="dialog" aria-controls="secret-modal">
+            <span class="secret-btn__glow" aria-hidden="true"></span>
+            <span class="secret-btn__txt"><span class="secret-btn__tag">секретный файл</span><span class="secret-btn__title display">Открыть сюрприз</span><span class="secret-btn__sub">только для своих · нужен пароль</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+</main>
+
+  <!-- Marquee + footer -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__inner display" id="marquee-inner">
+      <span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span>
+      <span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span>
+      <span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span>
+      <span>КАМИЛЬ · 20 ЛЕТ · С ДНЁМ РОЖДЕНИЯ · БОЛЬШЕ КАЙФА · ТЕПЛА · СВОИХ ЛЮДЕЙ РЯДОМ · </span>
+    </div>
+  </div>
+  <footer class="footer sec--black">
+    <div class="container footer__in">
+      <div>Камиль · 2026 · Сделано с душой, специально для тебя</div>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+
+  <!-- Secret file -->
+  <div class="secret-modal" id="secret-modal" role="dialog" aria-modal="true" aria-label="Секретный файл" aria-hidden="true" hidden>
+    <div class="secret-modal__backdrop" data-secret-close></div>
+    <div class="secret-modal__panel" role="document">
+      <button class="secret-modal__x" id="secret-close" type="button" aria-label="Закрыть">×</button>
+      <div class="secret-gate" id="secret-gate">
+        <div class="secret-gate__tag">Секретный файл</div>
+        <h3 class="secret-gate__title display">Вход только для своих</h3>
+        <p class="secret-gate__text">Введи пароль — дата рождения Камиля (ддммгггг), и откроется сюрприз.</p>
+        <form class="secret-form" id="secret-form" autocomplete="off">
+          <label class="secret-form__label" for="secret-pass">Пароль</label>
+          <div class="secret-form__row">
+            <input class="secret-form__input" id="secret-pass" name="secret-pass" type="password" inputmode="numeric" placeholder="например 05122006" aria-describedby="secret-msg">
+            <button class="secret-form__btn" type="submit">Открыть</button>
+          </div>
+          <p class="secret-msg" id="secret-msg" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="secret-content" id="secret-content" hidden>
+        <div class="secret-content__head">
+          <div class="secret-content__tag">Доступ открыт</div>
+          <h3 class="secret-content__title display">Секретное видео</h3>
+          <p class="secret-content__text">Этот момент — только для своих. С днём рождения!</p>
+        </div>
+        <div class="secret-video-wrap">
+          <video class="secret-video" id="secret-video" controls playsinline preload="metadata">
+            <source src="images/secret-0512.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true" hidden>
+    <button class="lb-x" id="lb-close" type="button" aria-label="Закрыть">×</button>
+    <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Предыдущее фото">←</button>
+    <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Следующее фото">→</button>
+    <figure class="lb-stage">
+      <img class="lb-img" id="lb-img" alt="" width="1280" height="960" decoding="async" loading="eager" onerror="this.style.display='none'" hidden>
+      <figcaption class="lb-cap" id="lb-cap">Фото 1 / 20</figcaption>
+    </figure>
+    <div class="lb-progress" aria-hidden="true"><span id="lb-prog"></span></div>
+  </div>
+
+  <!-- Музыка: Династия — Медкид и Виллиан -->
+  <audio id="bg-music" src="images/dynasty-medkid-vilian.mp3" preload="metadata" loop playsinline></audio>
+  <button class="music-btn" id="music-btn" type="button" aria-pressed="false" aria-label="Включить музыку" title="Династия — Медкид и Виллиан">♪ Музыка</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+  <script>
+  (function () {
+    'use strict';
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ---------- Birthday intro (fireworks) + Preloader ---------- */
+    var bdayIntro = document.getElementById('bday-intro');
+    var preloader = document.getElementById('preloader');
+    var percentEl = document.getElementById('preloader-percent');
+    var preloadImgs = Array.prototype.slice.call(document.querySelectorAll('.media-card__fig img, .tl-frame img')).filter(function(im){ return im.getAttribute('loading') !== 'lazy'; });
+    // lazy/ниже экрана картинки не ждём в прелоадере — так старт быстрее
+    var totalImgs = preloadImgs.length || 1;
+    var shownPct = 0, targetPct = 0, preloadDoneFlag = false, preloaderHidden = false;
+    var introReady = !bdayIntro, preloadReady = false, siteStarted = false;
+
+    /* fireworks */
+    var fw = (function(){
+      var c = document.getElementById('fw-canvas'); if (!c) return null;
+      var ctx = c.getContext && c.getContext('2d'); if (!ctx) return null;
+      var w=0,h=0,parts=[],rockets=[],running=false;
+      function resize(){ w=c.width=window.innerWidth; h=c.height=window.innerHeight; }
+      function rand(a,b){ return Math.random()*(b-a)+a; }
+      function burst(x,y){
+        var n=70+Math.floor(rand(0,50)), hue=rand(0,360);
+        for (var i=0;i<n;i++){ var a=rand(0,Math.PI*2), sp=rand(1.2,5.2);
+          parts.push({x:x,y:y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:1,decay:rand(0.008,0.02),h:hue+rand(-25,25),r:rand(1,2.6)});
+        }
+      }
+      function launch(){ rockets.push({x:rand(w*0.15,w*0.85),y:h+10,vy:rand(-12,-8),vx:rand(-1.2,1.2),tx:rand(h*0.12,h*0.45),h:rand(0,360)}); }
+      function loop(){
+        if (!running) return;
+        ctx.globalCompositeOperation='source-over';
+        ctx.fillStyle='rgba(18,18,18,0.28)';
+        ctx.fillRect(0,0,w,h);
+        ctx.globalCompositeOperation='lighter';
+        if (Math.random()<0.07) launch();
+        if (Math.random()<0.03) launch();
+        for (var i=rockets.length-1;i>=0;i--){ var r=rockets[i]; r.x+=r.vx; r.y+=r.vy; r.vy+=0.14; ctx.fillStyle='hsl('+r.h+',100%,70%)'; ctx.beginPath(); ctx.arc(r.x,r.y,2,0,Math.PI*2); ctx.fill();
+          if (r.vy>=-1 || r.y<=r.tx){ burst(r.x,r.y); rockets.splice(i,1); } }
+        for (var j=parts.length-1;j>=0;j--){ var p=parts[j]; p.x+=p.vx; p.y+=p.vy; p.vy+=0.045; p.vx*=0.985; p.vy*=0.985; p.life-=p.decay; if(p.life<=0){parts.splice(j,1);continue;} ctx.globalAlpha=p.life; ctx.fillStyle='hsl('+p.h+',100%,60%)'; ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fill(); }
+        ctx.globalAlpha=1;
+        requestAnimationFrame(loop);
+      }
+      window.addEventListener('resize', resize);
+      return {
+        start: function(){ if (running) return; running=true; resize(); ctx.clearRect(0,0,w,h); for(var k=0;k<4;k++){ setTimeout(launch, k*250); } loop(); },
+        stop: function(){ running=false; }
+      };
+    })();
+
+    function playHeroIntro() {
+      if (reduce || typeof gsap === 'undefined') {
+        document.querySelectorAll('.hi').forEach(function (el) { el.style.opacity=1; el.style.filter='none'; el.style.transform='none'; });
+        document.querySelectorAll('.hero__name .ch').forEach(function (el) { el.style.opacity=1; el.style.filter='none'; el.style.transform='none'; });
+        return;
+      }
+      var tl = gsap.timeline();
+      var chars = document.querySelectorAll('.hero__name .ch');
+      tl.to(chars, { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.7, ease: 'power3.out', stagger: 0.06 });
+      tl.to('.hero__badge.hi', { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.8, ease: 'power2.out' }, '-=0.35');
+      tl.to('[data-hi].hi:not(.hero__badge)', { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.8, ease: 'power2.out', stagger: 0.08 }, '-=0.5');
+    }
+
+    function startSite() {
+      if (siteStarted) return;
+      siteStarted = true;
+      if (window.__siteMusic && window.__siteMusic.tryPlay) window.__siteMusic.tryPlay();
+      document.body.classList.remove('is-loading');
+      if (preloader) preloader.classList.add('is-done');
+      window.setTimeout(function () {
+        if (preloader && preloader.parentNode) preloader.parentNode.removeChild(preloader);
+      }, 900);
+      if (bdayIntro) {
+        bdayIntro.classList.add('is-done');
+        window.setTimeout(function(){ if (fw) fw.stop(); if (bdayIntro && bdayIntro.parentNode) bdayIntro.parentNode.removeChild(bdayIntro); if (typeof ScrollTrigger !== 'undefined' && ScrollTrigger.refresh) { try { ScrollTrigger.refresh(); } catch(e){} } }, 1100);
+      }
+      window.setTimeout(function(){ if (typeof ScrollTrigger !== 'undefined' && ScrollTrigger.refresh) { try { ScrollTrigger.refresh(); } catch(e){} } }, 350);
+      window.setTimeout(playHeroIntro, 450);
+    }
+
+    function tryStartSite() {
+      if (siteStarted) return;
+      if (preloadReady && introReady) startSite();
+    }
+
+    function hidePreloader() {
+      if (preloaderHidden) return;
+      preloaderHidden = true;
+      preloadReady = true;
+      if (!bdayIntro) { startSite(); return; }
+      tryStartSite();
+      // absolute fallback in case intro logic stalls
+      window.setTimeout(function(){ if (!siteStarted) { introReady = true; startSite(); } }, 2000);
+    }
+
+    function finishIntro() {
+      if (introReady) return;
+      introReady = true;
+      if (window.__siteMusic && window.__siteMusic.tryPlay) window.__siteMusic.tryPlay();
+      tryStartSite();
+    }
+
+    function countLoaded() {
+      var c = 0;
+      for (var i = 0; i < preloadImgs.length; i++) {
+        var im = preloadImgs[i];
+        if (im.complete) c++;
+      }
+      return c;
+    }
+
+    function tickPreloader() {
+      if (preloaderHidden) return;
+      var real = preloadImgs.length ? Math.round((countLoaded() / totalImgs) * 100) : 100;
+      if (preloadDoneFlag) real = 100;
+      if (real > targetPct) targetPct = real;
+      shownPct += (targetPct - shownPct) * 0.2;
+      if (targetPct - shownPct < 0.6) shownPct = targetPct;
+      if (percentEl) percentEl.textContent = Math.round(shownPct) + '%';
+      if (preloadDoneFlag && shownPct >= 99.5) {
+        if (percentEl) percentEl.textContent = '100%';
+        window.setTimeout(hidePreloader, 180);
+        return;
+      }
+      requestAnimationFrame(tickPreloader);
+    }
+
+    function finishPreload() {
+      preloadDoneFlag = true;
+      targetPct = 100;
+    }
+
+    if (reduce) {
+      if (bdayIntro && bdayIntro.parentNode) bdayIntro.parentNode.removeChild(bdayIntro);
+      introReady = true;
+      if (percentEl) percentEl.textContent = '100%';
+      window.setTimeout(hidePreloader, 30);
+    } else {
+      if (bdayIntro && fw) {
+        fw.start();
+        window.setTimeout(finishIntro, 2200);
+        bdayIntro.addEventListener('click', finishIntro);
+        bdayIntro.addEventListener('wheel', finishIntro, { passive: true });
+        bdayIntro.addEventListener('touchstart', finishIntro, { passive: true });
+      } else {
+        introReady = true;
+      }
+      requestAnimationFrame(tickPreloader);
+      window.addEventListener('load', finishPreload);
+      window.setTimeout(finishPreload, 900);
+      // hard safety fallback
+      window.setTimeout(function () {
+        if (!preloaderHidden) { preloadDoneFlag = true; targetPct = 100; hidePreloader(); }
+      }, 1800);
+    }
+
+    /* ---------- Scroll animations ---------- */
+    var scrollInited = false;
+    function initScroll() {
+      if (scrollInited) return;
+      scrollInited = true;
+
+      if (reduce || typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
+        document.querySelectorAll('.reveal, .ig').forEach(function (el) { el.classList.add('is-in'); el.style.opacity=1; el.style.transform='none'; el.style.filter='none'; });
+        document.querySelectorAll('.split-line').forEach(function (el) { el.classList.add('in'); });
+        document.querySelectorAll('.fly__item').forEach(function (el) { el.style.opacity=1; el.style.transform='none'; el.style.filter='none'; el.style.position='relative'; el.style.left='auto'; el.style.top='auto'; });
+        var fly = document.querySelector('.fly');
+        if (fly) { fly.style.height='auto'; }
+        var fsticky = document.querySelector('.fly__sticky');
+        if (fsticky) { fsticky.style.position='relative'; fsticky.style.height='auto'; fsticky.style.overflow='visible'; fsticky.style.perspective='none'; }
+        var fstage = document.querySelector('.fly__stage');
+        if (fstage) { fstage.style.position='relative'; fstage.style.display='grid'; fstage.style.gridTemplateColumns='repeat(auto-fit,minmax(220px,1fr))'; fstage.style.gap='20px'; fstage.style.padding='120px 20px 40px'; fstage.style.transformStyle='flat'; }
+        var iam = document.querySelector('.iamgleb');
+        if (iam) { iam.style.height='auto'; }
+        var ist = document.querySelector('.iamgleb__sticky');
+        if (ist) { ist.style.position='relative'; ist.style.height='auto'; ist.style.overflow='visible'; }
+        var itr = document.getElementById('iamgleb-track');
+        if (itr) { itr.style.transform='none'; }
+        document.querySelectorAll('.tl-card, .tl-year__head, .tl-secret, .tl-q').forEach(function(el){ el.classList.add('is-in'); el.style.opacity=1; el.style.transform='none'; el.style.filter='none'; });
+        document.querySelectorAll('.reveal-video').forEach(function(v){ try{ v.play().catch(function(){}); }catch(e){} });
+        return;
+      }
+
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Lenis smooth scroll (synced with GSAP ticker for smoother scrub/pins)
+      var lenis = null;
+      if (typeof Lenis !== 'undefined') {
+        try {
+          lenis = new Lenis({ duration: 1.05, smoothWheel: true, smoothTouch: false, syncTouch: false });
+          lenis.on('scroll', ScrollTrigger.update);
+          gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+          gsap.ticker.lagSmoothing(0);
+        } catch (e) { lenis = null; }
+      }
+
+      // Плавный скролл по якорям (через Lenis, с запасным вариантом)
+      document.querySelectorAll('a[href^="#"]').forEach(function(a){
+        a.addEventListener('click', function(e){
+          var href = a.getAttribute('href');
+          if (!href || href === '#' || href.length < 2) return;
+          var target = null;
+          try { target = document.querySelector(href); } catch(err) { target = null; }
+          if (!target) return;
+          e.preventDefault();
+          if (lenis && typeof lenis.scrollTo === 'function') {
+            try { lenis.scrollTo(target, { offset: 0, duration: 1.1 }); return; } catch(err) {}
+          }
+          try { target.scrollIntoView({behavior:'smooth', block:'start'}); } catch(err) { target.scrollIntoView(true); }
+        });
+      });
+
+      // Generic reveals
+      gsap.utils.toArray('.reveal').forEach(function (el) {
+        gsap.to(el, {
+          opacity: 1, y: 0, filter: 'blur(0px)', duration: 1, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        });
+      });
+
+      // Split lines (slide up)
+      gsap.utils.toArray('.split-line').forEach(function (el) {
+        var inner = el.querySelector('.i');
+        if (!inner) return;
+        gsap.to(inner, {
+          y: 0, duration: 1, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        });
+      });
+
+      // Horizontal big text
+      var track = document.getElementById('hscroll-track');
+      var hsec = document.querySelector('.hscroll');
+      if (track && hsec) {
+        gsap.to(track, {
+          x: function () { return -(track.scrollWidth - window.innerWidth * 0.6); },
+          ease: 'none',
+          scrollTrigger: { trigger: hsec, start: 'top top', end: 'bottom bottom', scrub: 1.4 }
+        });
+      }
+
+      // Имя уходит влево, фотки прикреплены (iamgleb)
+      var iTrack = document.getElementById('iamgleb-track');
+      var iSec = document.querySelector('.iamgleb');
+      if (iTrack && iSec) {
+        var getIamStartX = function(){ return Math.min(window.innerWidth * 0.48, 460); };
+        var getIamEndX = function(){ return -Math.max(0, iTrack.scrollWidth - window.innerWidth + 24); };
+        gsap.fromTo(iTrack,
+          { x: getIamStartX },
+          { x: getIamEndX,
+            ease: 'none',
+            immediateRender: false,
+            overwrite: 'auto',
+            scrollTrigger: {
+              trigger: iSec,
+              start: 'top top',
+              end: 'bottom bottom',
+              scrub: 0.6,
+              invalidateOnRefresh: true,
+              anticipatePin: 1
+            }
+          }
+        );
+      }
+
+      // Видео в блоке моментов/хронологии: плавно проигрывать в видимой области
+      gsap.utils.toArray('.reveal-video').forEach(function (vid) {
+        ScrollTrigger.create({
+          trigger: vid,
+          start: 'top 85%',
+          end: 'bottom 15%',
+          onEnter: function(){ var p = vid.play(); if (p && p.catch) p.catch(function(){}); },
+          onEnterBack: function(){ var p = vid.play(); if (p && p.catch) p.catch(function(){}); },
+          onLeave: function(){ vid.pause(); },
+          onLeaveBack: function(){ vid.pause(); }
+        });
+      });
+
+      // Gallery: 3D fly-through (как на sasavot, секция time)
+      (function initFlyGallery(){
+        var flyItems = gsap.utils.toArray('.fly__item');
+        var flySec = document.querySelector('.fly');
+        if (!flyItems.length || !flySec) return;
+
+        var basePositions = [
+          { x: -520, y: -260 }, { x: -480, y: -120 }, { x: -560, y: 0 }, { x: -500, y: 140 }, { x: -540, y: 280 },
+          { x: 520, y: -260 }, { x: 480, y: -120 }, { x: 560, y: 0 }, { x: 500, y: 140 }, { x: 540, y: 240 }
+        ];
+        function shuffle(arr){
+          var a = arr.slice();
+          for (var i = a.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var t = a[i]; a[i] = a[j]; a[j] = t;
+          }
+          return a;
+        }
+        var posPool = [];
+        while (posPool.length < flyItems.length) posPool = posPool.concat(shuffle(basePositions));
+        var positions = posPool.slice(0, flyItems.length);
+
+        var s = Math.min(1, window.innerWidth / 1200);
+
+        flyItems.forEach(function (item, i) {
+          gsap.set(item, {
+            x: positions[i].x * s,
+            y: positions[i].y * s,
+            xPercent: -50,
+            yPercent: -50,
+            z: 1200,
+            scale: 1.6,
+            opacity: 0,
+            filter: 'blur(2px)'
+          });
+        });
+
+        ScrollTrigger.create({
+          trigger: flySec,
+          start: 'top top',
+          end: 'bottom bottom',
+          scrub: true,
+          onUpdate: function (self) {
+            var p = self.progress;
+            var delay = 0.22;
+            var timelineLength = 1 + delay * flyItems.length;
+            var t = p * timelineLength;
+            var first = Math.floor((t - 1) / delay) - 1;
+            var last = Math.ceil(t / delay) + 1;
+            if (first < 0) first = 0;
+            if (last >= flyItems.length) last = flyItems.length - 1;
+            flyItems.forEach(function (item, i) {
+              if (i < first || i > last) {
+                if (item.__flyVis) {
+                  gsap.set(item, { opacity: 0, filter: 'blur(2px)' });
+                  item.style.pointerEvents = 'none';
+                  item.__flyVis = 0;
+                }
+                return;
+              }
+              var local = t - i * delay;
+              if (local <= 0) local = 0; else if (local >= 1) local = 1;
+              var z = 1200 + ( -4200 - 1200 ) * local;
+              var scale = 1.6 + (0.3 - 1.6) * local;
+              var fadeIn = local / 0.18; if (fadeIn > 1) fadeIn = 1; else if (fadeIn < 0) fadeIn = 0;
+              var fadeOut = (1 - local) / 0.4; if (fadeOut > 1) fadeOut = 1; else if (fadeOut < 0) fadeOut = 0;
+              var opacity = fadeIn < fadeOut ? fadeIn : fadeOut;
+              var blur;
+              if (local < 0.3) blur = 2 * (1 - local / 0.3);
+              else if (local > 0.7) blur = 2 * ((local - 0.7) / 0.3);
+              else blur = 0;
+              var sidePull = (1 - local) * 1.4;
+              var x = positions[i].x * s * sidePull;
+              var y = positions[i].y * s * (0.9 + (1 - local) * 0.2);
+              gsap.set(item, { x: x, y: y, z: z, scale: scale, opacity: opacity, filter: 'blur(' + blur + 'px)' });
+              item.style.pointerEvents = opacity > 0.25 ? 'auto' : 'none';
+              item.__flyVis = opacity > 0.001 ? 1 : 0;
+            });
+          }
+        });
+      })();
+
+      // Stagger cards/rows/facts a bit
+      gsap.utils.toArray('.cards .card, .rows .row, .facts .fact').forEach(function (el) {
+        gsap.fromTo(el, { opacity: 0, y: 40, filter: 'blur(8px)' }, {
+          opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.9, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' }
+        });
+      });
+
+      ScrollTrigger.refresh();
+    }
+
+    // Старт анимаций как можно раньше, не дожидаясь полной загрузки тяжёлых медиа
+    function tryInitScroll(){
+      if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
+        window.addEventListener('load', initScroll, { once: true });
+        return;
+      }
+      initScroll();
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tryInitScroll, { once: true });
+    else tryInitScroll();
+    window.addEventListener('load', function(){
+      if (scrollInited && typeof ScrollTrigger !== 'undefined' && ScrollTrigger.refresh) {
+        try { ScrollTrigger.refresh(); } catch(e){}
+      } else {
+        tryInitScroll();
+      }
+    }, { once: true });
+    // лёгкий refresh после переходов прелоадера/интро
+    window.setTimeout(function(){ if (typeof ScrollTrigger !== 'undefined' && ScrollTrigger.refresh) { try { ScrollTrigger.refresh(); } catch(e){} } }, 1200);
+
+    /* ---------- Music (Династия — Медкид и Виллиан) ---------- */
+    (function(){
+      var music = document.getElementById('bg-music');
+      var mbtn = document.getElementById('music-btn');
+      if (!music || !mbtn) return;
+      var userPaused = false;
+      var pausedByVideo = false;
+      var wantsPlay = true;
+      music.volume = 0.04;
+      function setState(on){
+        mbtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        mbtn.textContent = on ? '❚❚ Музыка' : '♪ Музыка';
+      }
+      function isAudibleVideoPlaying(){
+        var vids = document.querySelectorAll('video');
+        for (var i = 0; i < vids.length; i++) {
+          var v = vids[i];
+          if (!v.paused && !v.ended && v.readyState > 1 && !v.muted && v.volume > 0) return true;
+        }
+        return false;
+      }
+      function tryPlay(){
+        if (userPaused || isAudibleVideoPlaying()) { setState(!music.paused); return; }
+        wantsPlay = true;
+        pausedByVideo = false;
+        music.muted = false;
+        var p = music.play();
+        if (p && p.then) {
+          p.then(function(){ setState(!music.paused); }).catch(function(){
+            try {
+              music.muted = true;
+              var p2 = music.play();
+              if (p2 && p2.catch) p2.catch(function(){ setState(false); });
+              else setState(!music.paused);
+            } catch(e){ setState(false); }
+          });
+        } else if (p && p.catch) {
+          p.catch(function(){
+            try { music.muted = true; var p2 = music.play(); if (p2 && p2.catch) p2.catch(function(){ setState(false); }); } catch(e){ setState(false); }
+          });
+        }
+        setState(!music.paused);
+      }
+      function pauseForVideo(){
+        if (!music.paused) { pausedByVideo = true; music.pause(); }
+      }
+      function resumeAfterVideo(){
+        if (!userPaused && !isAudibleVideoPlaying()) {
+          if (pausedByVideo || music.paused) { pausedByVideo = false; tryPlay(); }
+        }
+      }
+      window.__siteMusic = { pauseForVideo: pauseForVideo, resumeAfterVideo: resumeAfterVideo, tryPlay: tryPlay, isAnyVideoPlaying: isAudibleVideoPlaying };
+      music.addEventListener('play', function(){ setState(true); });
+      music.addEventListener('pause', function(){ setState(false); });
+      mbtn.addEventListener('click', function(e){
+        e.stopPropagation();
+        if (music.paused) { userPaused = false; pausedByVideo = false; music.muted = false; wantsPlay = true; tryPlay(); }
+        else { userPaused = true; pausedByVideo = false; wantsPlay = false; music.pause(); setState(false); }
+      });
+      // попытка запустить сразу при заходе (если браузер запретит звук — включим на первом действии)
+      tryPlay();
+      document.addEventListener('DOMContentLoaded', function(){ if (wantsPlay && !userPaused) tryPlay(); }, { once: true });
+      if (document.readyState === 'complete') { if (wantsPlay && !userPaused) tryPlay(); } else { window.addEventListener('load', function(){ if (wantsPlay && !userPaused) tryPlay(); }, { once: true }); }
+      window.addEventListener('pageshow', function(){ if (wantsPlay && !userPaused) tryPlay(); });
+      document.addEventListener('visibilitychange', function(){ if (!document.hidden && wantsPlay && !userPaused) tryPlay(); });
+      window.addEventListener('focus', function(){ if (wantsPlay && !userPaused) tryPlay(); });
+      // надёжный запуск со звуком при первом любом взаимодействии
+      var firstDone = false;
+      function onFirst(){
+        if (firstDone) return;
+        firstDone = true;
+        if (!userPaused) { music.muted = false; wantsPlay = true; tryPlay(); }
+        ['click','pointerdown','pointerup','touchstart','touchend','mousedown','keydown','wheel'].forEach(function(ev){
+          document.removeEventListener(ev, onFirst, true);
+          window.removeEventListener(ev, onFirst, true);
+        });
+      }
+      ['click','pointerdown','pointerup','touchstart','touchend','mousedown','keydown','wheel'].forEach(function(ev){
+        document.addEventListener(ev, onFirst, { capture: true, passive: true });
+        window.addEventListener(ev, onFirst, { capture: true, passive: true });
+      });
+      var intro = document.getElementById('bday-intro');
+      if (intro) {
+        intro.addEventListener('pointerdown', function(){ if (!userPaused) { music.muted = false; wantsPlay = true; tryPlay(); } }, { passive: true });
+        intro.addEventListener('click', function(){ if (!userPaused) { music.muted = false; wantsPlay = true; tryPlay(); } }, { passive: true });
+      }
+      var introStart = document.querySelector('.bday-intro__start');
+      if (introStart) introStart.addEventListener('click', function(){ if (!userPaused) { music.muted = false; wantsPlay = true; tryPlay(); } }, { passive: true });
+      // когда включается любое видео — выключать музыку сайта
+      function bindVideo(v){
+        if (v.__musicBound) return; v.__musicBound = true;
+        function onSoundState(){
+          if (!v.paused && !v.ended && !v.muted && v.volume > 0) pauseForVideo();
+          else window.setTimeout(resumeAfterVideo, 60);
+        }
+        v.addEventListener('play', onSoundState);
+        v.addEventListener('playing', onSoundState);
+        v.addEventListener('volumechange', onSoundState);
+        v.addEventListener('pause', function(){ window.setTimeout(resumeAfterVideo, 60); });
+        v.addEventListener('ended', function(){ window.setTimeout(resumeAfterVideo, 60); });
+      }
+      document.querySelectorAll('video').forEach(bindVideo);
+      window.setTimeout(function(){ document.querySelectorAll('video').forEach(bindVideo); }, 1200);
+    })();
+
+
+      // Пересчёт триггеров после загрузки/раскладки (плавный скролл, корректные пины)
+      var _refreshST = function(){ if (typeof ScrollTrigger !== 'undefined' && ScrollTrigger.refresh) { try { ScrollTrigger.refresh(); } catch(e){} } };
+      window.addEventListener('load', _refreshST, { once: true });
+      if (document.fonts && document.fonts.ready) { document.fonts.ready.then(function(){ window.setTimeout(_refreshST, 60); }).catch(function(){}); }
+      window.setTimeout(_refreshST, 900);
+      window.setTimeout(_refreshST, 2000);
+
+      // Timeline: birthdays by year (появление слева направо при скролле, sasavot-like)
+      (function initTimeline(){
+        if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+        try { gsap.registerPlugin(ScrollTrigger); } catch(e) {}
+        gsap.utils.toArray('.tl-year').forEach(function(year){
+          if (year.classList.contains('tl-year--secret')) return;
+          var cards = year.querySelectorAll('.tl-card');
+          cards.forEach(function(card){
+            var fromX = -Math.min(window.innerWidth * 0.18, 160);
+            gsap.fromTo(card,
+              { x: fromX, autoAlpha: 0, clipPath: 'inset(0 100% 0 0)' },
+              { x: 0, autoAlpha: 1, clipPath: 'inset(0 0% 0 0)', ease: 'none',
+                scrollTrigger: {
+                  trigger: card,
+                  start: 'top 92%',
+                  end: 'top 58%',
+                  scrub: 0.9,
+                  invalidateOnRefresh: true
+                }
+              }
+            );
+            var media = card.querySelector('img, video');
+            if (media) {
+              gsap.fromTo(media,
+                { x: -36, scale: 1.05 },
+                { x: 0, scale: 1, ease: 'none',
+                  scrollTrigger: { trigger: card, start: 'top 94%', end: 'top 52%', scrub: 1, invalidateOnRefresh: true }
+                }
+              );
+            }
+          });
+        });
+        // 2026: секретная глава с glitch-эффектами
+        var secretYear = document.querySelector('.tl-year--2026');
+        var secret = secretYear ? secretYear.querySelector('.tl-secret') : null;
+        if (secret) {
+          var qs = secret.querySelectorAll('.tl-q');
+          var inner = secret.querySelector('.tl-secret__inner');
+          var head = secretYear.querySelector('.tl-year__head');
+          if (head) {
+            gsap.fromTo(head, { autoAlpha: 0, y: 24, filter: 'blur(10px)' }, { autoAlpha: 1, y: 0, filter: 'blur(0px)', duration: 1, ease: 'power3.out',
+              scrollTrigger: { trigger: secretYear, start: 'top 85%', toggleActions: 'play none none none' }
+            });
+          }
+          gsap.fromTo(secret,
+            { autoAlpha: 0, y: 40, skewX: -6, filter: 'blur(14px) saturate(1.4) hue-rotate(20deg)' },
+            { autoAlpha: 1, y: 0, skewX: 0, filter: 'blur(0px) saturate(1) hue-rotate(0deg)', duration: 1.1, ease: 'power4.out',
+              scrollTrigger: { trigger: secret, start: 'top 85%', toggleActions: 'play none none none' }
+            }
+          );
+          if (inner) {
+            gsap.fromTo(inner.children, { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: 'power2.out', stagger: 0.12,
+              scrollTrigger: { trigger: secret, start: 'top 82%', toggleActions: 'play none none none' }
+            });
+          }
+          if (qs && qs.length) {
+            gsap.fromTo(qs, { autoAlpha: 0, scale: 0.5, rotation: -12 }, { autoAlpha: 1, scale: 1, rotation: 0, duration: 0.7, ease: 'back.out(1.8)', stagger: 0.05,
+              scrollTrigger: { trigger: secret, start: 'top 85%', toggleActions: 'play none none none' }
+            });
+          }
+          gsap.fromTo(secret,
+            { clipPath: 'inset(0 0 100% 0)' },
+            { clipPath: 'inset(0 0 0% 0)', duration: 1.1, ease: 'power4.out',
+              scrollTrigger: { trigger: secret, start: 'top 88%', toggleActions: 'play none none none' }
+            }
+          );
+        }
+      })();
+
+
+    // Finale: epic scroll animations
+    (function initFinale(){
+      if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+      var fin = document.querySelector('.finale');
+      if (!fin) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      try { gsap.registerPlugin(ScrollTrigger); } catch(e) {}
+      var lines = fin.querySelectorAll('.fin-line');
+      lines.forEach(function(line, i){
+        var words = line.querySelectorAll('.fin-word');
+        gsap.fromTo(words,
+          { yPercent: 120, rotateX: -40, autoAlpha: 0, filter: 'blur(10px)' },
+          { yPercent: 0, rotateX: 0, autoAlpha: 1, filter: 'blur(0px)', duration: 1.1, ease: 'power4.out', stagger: 0.08,
+            scrollTrigger: { trigger: line, start: 'top 88%', toggleActions: 'play none none none' }
+          }
+        );
+      });
+      var ftxt = fin.querySelector('.finale__text');
+      if (ftxt) {
+        gsap.fromTo(ftxt, { y: 40, autoAlpha: 0, filter: 'blur(8px)' }, { y: 0, autoAlpha: 1, filter: 'blur(0px)', duration: 1, ease: 'power3.out',
+          scrollTrigger: { trigger: ftxt, start: 'top 88%', toggleActions: 'play none none none' } });
+      }
+      var actions = fin.querySelector('.finale__actions');
+      if (actions) {
+        gsap.fromTo(actions, { y: 30, autoAlpha: 0, scale: 0.96 }, { y: 0, autoAlpha: 1, scale: 1, duration: 0.9, ease: 'back.out(1.4)',
+          scrollTrigger: { trigger: actions, start: 'top 90%', toggleActions: 'play none none none' } });
+      }
+      gsap.to('.finale__orb--1', { yPercent: 10, xPercent: 6, ease: 'none', scrollTrigger: { trigger: fin, start: 'top bottom', end: 'bottom top', scrub: 1.2 } });
+      gsap.to('.finale__orb--2', { yPercent: -12, xPercent: -8, ease: 'none', scrollTrigger: { trigger: fin, start: 'top bottom', end: 'bottom top', scrub: 1.4 } });
+    })();
+
+    // Secret file modal (password = DOB 05.12.2006)
+    (function initSecret(){
+      try {
+      var openBtn = document.getElementById('secret-open');
+      var modal = document.getElementById('secret-modal');
+      var closeBtn = document.getElementById('secret-close');
+      var form = document.getElementById('secret-form');
+      var pass = document.getElementById('secret-pass');
+      var msg = document.getElementById('secret-msg');
+      var gate = document.getElementById('secret-gate');
+      var content = document.getElementById('secret-content');
+      var video = document.getElementById('secret-video');
+      if (!openBtn || !modal) return;
+      var lastFocus = null;
+      function setMsg(text, ok){ if(msg){ msg.textContent = text || ''; msg.classList.toggle('is-ok', !!ok); } }
+      function openModal(){
+        lastFocus = document.activeElement;
+        modal.hidden = false;
+        modal.getBoundingClientRect();
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden','false');
+        document.body.style.overflow = 'hidden';
+        window.setTimeout(function(){ (gate && !gate.hidden ? pass : closeBtn) && (gate && !gate.hidden ? pass : closeBtn).focus({preventScroll:true}); }, 40);
+      }
+      function closeModal(){
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden','true');
+        document.body.style.overflow = '';
+        if (video) { try{ video.pause(); }catch(e){} }
+        window.setTimeout(function(){ modal.hidden = true; }, 300);
+        if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+        if (window.__siteMusic && window.__siteMusic.resumeAfterVideo) window.__siteMusic.resumeAfterVideo();
+      }
+      openBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', function(e){ if (e.target && e.target.hasAttribute('data-secret-close')) closeModal(); });
+      document.addEventListener('keydown', function(e){ if (!modal.hidden && e.key === 'Escape') { e.preventDefault(); closeModal(); } });
+      if (form) form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var val = (pass && pass.value || '').replace(/\D/g,'');
+        if (val === '05122006' || val === '5122006') {
+          setMsg('Красавчик, доступ открыт!', true);
+          if (gate) gate.hidden = true;
+          if (content) content.hidden = false;
+          window.setTimeout(function(){ if (video) { try{ var p = video.play(); if (p && p.catch) p.catch(function(){}); }catch(err){} } }, 150);
+        } else {
+          setMsg('Пароль не тот, брат. Подсказка: дата рождения (ддммгггг).');
+          modal.classList.remove('shake'); void modal.offsetWidth; modal.classList.add('shake');
+          if (pass) { pass.focus(); pass.select(); }
+        }
+      });
+    } catch(e) {}
+    })();
+
+
+    /* ---------- Lightbox ---------- */
+    try {
+    var shots = Array.prototype.slice.call(document.querySelectorAll('.shot__btn'));
+    var lb = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lb-img');
+    var lbCap = document.getElementById('lb-cap');
+    var lbProg = document.getElementById('lb-prog');
+    var lbClose = document.getElementById('lb-close');
+    var lbPrev = document.getElementById('lb-prev');
+    var lbNext = document.getElementById('lb-next');
+    var cur = 0, lastFocus = null;
+
+    function renderLb(i) {
+      cur = (i + shots.length) % shots.length;
+      var img = shots[cur].querySelector('img');
+      if (!img) return;
+      lbImg.hidden = false;
+      lbImg.src = img.currentSrc || img.getAttribute('src');
+      lbImg.alt = img.alt || ('Фото ' + (cur + 1));
+      lbCap.textContent = 'Фото ' + (cur + 1) + ' / ' + shots.length;
+      if (lbProg) lbProg.style.transform = 'scaleX(' + ((cur + 1) / shots.length) + ')';
+    }
+    function openLb(i) {
+      if (!lb) return;
+      lastFocus = document.activeElement;
+      renderLb(i);
+      lb.hidden = false;
+      lb.getBoundingClientRect();
+      lb.classList.add('is-open');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      window.setTimeout(function(){ lbClose && lbClose.focus({preventScroll:true}); }, 40);
+    }
+    function closeLb() {
+      if (!lb) return;
+      lb.classList.remove('is-open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      window.setTimeout(function(){ lb.hidden = true; }, 260);
+      if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+    }
+    shots.forEach(function (btn, i) { btn.addEventListener('click', function(){ openLb(i); }); });
+    if (lbClose) lbClose.addEventListener('click', closeLb);
+    if (lbPrev) lbPrev.addEventListener('click', function(){ renderLb(cur - 1); });
+    if (lbNext) lbNext.addEventListener('click', function(){ renderLb(cur + 1); });
+    if (lb) lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', function(e){
+      if (!lb || lb.hidden) return;
+      if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); renderLb(cur - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); renderLb(cur + 1); }
+    });
+    } catch(e) {}
+  })();
+  </script>
+</body>
+</html>
