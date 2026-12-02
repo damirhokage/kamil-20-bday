@@ -59,10 +59,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero__hint{color:var(--gray);font-size:clamp(13px,1vw,18px);max-width:36ch}
 .hero__scroll{color:var(--gray);font-size:clamp(13px,1vw,18px);justify-self:end}
 .hero__actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border:1px solid var(--line);font-size:14px;letter-spacing:.02em;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border:1px solid var(--line);font-size:14px;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s}
 .btn--fill{background:var(--orange);color:var(--black);border-color:var(--orange);font-weight:700}
-.btn:hover{border-color:var(--orange);color:var(--orange)}
-.btn--fill:hover{background:#ff6145;color:var(--black)}
+.btn:hover{border-color:var(--orange);color:var(--orange);transform:translateY(-1px)}
+.btn--fill:hover{background:#ff6145;color:var(--black);box-shadow:0 8px 24px rgba(255,71,38,.28)}
 .hi{opacity:0;filter:blur(10px);transform:translateY(18px)}
 
 /* Birthday intro + fireworks */
@@ -93,7 +93,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ig7{top:-12vh;left:96%;width:clamp(90px,11vw,190px);transform:rotate(3deg)}
 
 /* Music button */
-.music-btn{position:fixed;right:14px;bottom:14px;right:max(14px, env(safe-area-inset-right, 14px));bottom:max(14px, env(safe-area-inset-bottom, 14px));z-index:1200;padding:10px 14px;border:1px solid var(--line);background:rgba(18,18,18,.72);color:var(--white);font-size:13px;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.music-btn{position:fixed;right:14px;bottom:14px;right:max(16px, env(safe-area-inset-right, 16px));bottom:max(16px, env(safe-area-inset-bottom, 16px));z-index:1200;padding:11px 16px;border:1px solid var(--line);background:rgba(18,18,18,.72);color:var(--white);font-size:13px;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
 .music-btn:hover,.music-btn[aria-pressed="true"]{border-color:var(--orange);color:var(--orange)}
 
 /* Media (photo/video for text) */
@@ -107,7 +107,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .media-card__text p{font-size:clamp(16px,1.25vw,22px);color:var(--gray);line-height:1.45}
 .media-card__fig{margin:0;position:relative;overflow:hidden;background:#111;border:1px solid var(--line)}
 .media-card__fig img,.media-card__fig video{width:100%;height:auto;display:block}
-.media-card__fig video{max-height:70vh;object-fit:cover;background:#000}
+.media-card__fig video{max-height:68vh;object-fit:cover;background:#000}
 .media-badge{position:absolute;left:14px;bottom:14px;background:rgba(18,18,18,.75);color:#fff;border:1px solid rgba(255,255,255,.2);padding:6px 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 
 @media(max-width:900px){
@@ -139,15 +139,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tl-shot,.tl-frame{display:block;width:100%;height:100%}
 .tl-shot{padding:0;margin:0;border:0;background:none;text-align:inherit;cursor:pointer;position:relative;overflow:hidden}
 .tl-frame{position:relative;overflow:hidden;background:#0f0f0f;border:1px solid #262626}
-.tl-frame img,.tl-frame video{width:100%;height:100%;display:block;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .6s ease}
+.tl-frame img,.tl-frame video{width:100%;height:100%;display:block;object-fit:cover;transition:transform 0.7s cubic-bezier(.2,.8,.2,1),filter .5s ease}
 .tl-card--photo .tl-frame{aspect-ratio:4/5}
 .tl-card--photo .tl-frame img{filter:saturate(.98) contrast(1.02)}
 .tl-card--video .tl-frame{aspect-ratio:auto;max-height:none;background:#0b0b0b}
 .tl-card--video .tl-frame video{width:100%;height:auto;max-height:min(78vh,760px);object-fit:contain;background:#0b0b0b}
 .tl-card--video .media-card__cap,.tl-card .media-card__cap{color:var(--gray);font-size:13px;letter-spacing:.04em}
-.tl-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,rgba(255,255,255,.08) 45%,transparent 70%);transform:translateX(-120%);transition:transform .9s ease;pointer-events:none}
+.tl-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,rgba(255,255,255,.08) 45%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease;pointer-events:none}
 .tl-card--photo:hover .tl-shot::after{transform:translateX(120%)}
-.tl-card--photo:hover .tl-frame img{transform:scale(1.045);filter:saturate(1.05) contrast(1.03)}
+.tl-card--photo:hover .tl-frame img{transform:scale(1.038);filter:saturate(1.06) contrast(1.03)}
 .tl-grid--2024 .tl-card--video{grid-column:span 6}
 .tl-grid--2024 .tl-card--photo{grid-column:span 4}
 
@@ -200,7 +200,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .tl-year__num{line-height:.9}
 }
 @media(max-width:640px){
-  .tl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .tl-card--photo,.tl-card--video{grid-column:auto}
   .tl-card--video{grid-column:1 / -1}
   .tl-grid--2024 .tl-card--photo{grid-column:auto}
@@ -224,7 +224,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .intro-copy{font-size:clamp(18px,1.4vw,26px);line-height:1.45;color:var(--white)}
 .intro-copy strong{color:var(--orange);font-weight:700}
 .facts{display:grid;gap:14px}
-.fact{border:1px solid var(--line);padding:20px 22px;background:rgba(255,255,255,.02)}
+.fact{border:1px solid var(--line);padding:18px 20px;background:rgba(255,255,255,.02);transition:border-color .25s}
 .fact__t{font-size:clamp(20px,2vw,30px);color:var(--orange);margin-bottom:6px}
 .fact__d{font-size:clamp(14px,1.05vw,18px);color:var(--gray);line-height:1.4}
 
@@ -246,7 +246,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* Ach cards */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
-.card{border:1px solid var(--line);padding:26px;background:rgba(255,255,255,.02)}
+.card{border:1px solid var(--line);padding:24px;background:rgba(255,255,255,.02);transition:border-color .25s,transform .25s}
+.card:hover{border-color:rgba(255,71,38,.3);transform:translateY(-2px)}
 .card__tag{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
 .card__t{font-size:clamp(22px,2.4vw,40px);line-height:1;color:var(--white);margin-bottom:10px}
 .card__d{font-size:clamp(14px,1.05vw,18px);color:var(--gray);line-height:1.45}
@@ -349,7 +350,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lb-stage{margin:0;max-width:min(1200px,94vw);display:grid;gap:12px;justify-items:center}
 .lb-img{max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;background:#111}
 .lb-cap{color:var(--white);font-size:15px;text-align:center}
-.lb-x,.lb-nav{position:absolute;width:48px;height:48px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;transition:background .2s,border-color .2s}
+.lb-x,.lb-nav{position:absolute;width:48px;height:48px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;transition:background .2s,border-color .2s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .lb-x:hover,.lb-nav:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
 .lb-x{top:18px;right:18px;font-size:28px}
 .lb-prev{left:18px;top:50%;transform:translateY(-50%)}
@@ -359,11 +360,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media(max-width:700px){.lb-prev{left:8px}.lb-next{right:8px}.lb-x{top:10px;right:10px}}
 
 /* Reveal base states (animated by GSAP/IO fallback) */
-.reveal{opacity:0;transform:translateY(50px);filter:blur(10px)}
-.reveal.is-in{opacity:1;transform:none;filter:blur(0);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1),filter 1s cubic-bezier(.22,1,.36,1)}
+.reveal{opacity:0;transform:translateY(40px);filter:blur(8px)}
+.reveal.is-in{opacity:1;transform:none;filter:blur(0);transition:opacity 0.8s cubic-bezier(.22,1,.36,1),transform 0.8s cubic-bezier(.22,1,.36,1),filter 0.8s cubic-bezier(.22,1,.36,1)}
 .split-line{display:block;overflow:hidden}
 .split-line .i{display:block;transform:translateY(115%)}
-.split-line.in .i{transform:translateY(0);transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.split-line.in .i{transform:translateY(0);transition:transform 0.9s cubic-bezier(.22,1,.36,1)}
 
 /* Responsive */
 @media(max-width:980px){
@@ -384,10 +385,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media(max-width:480px){
   .hero__name{font-size:clamp(42px,16vw,120px)}
   .hero__top{flex-direction:column;gap:8px;align-items:flex-start}
-  .hero__center{padding:4vh 0}
+  .hero__center{padding:3vh 0}
   .hero__actions{flex-direction:column;align-items:stretch}
   .hero__actions .btn{justify-content:center;width:100%}
-  .bday-intro__title{font-size:clamp(28px,8vw,64px)}
+  .bday-intro__title{font-size:clamp(26px,8vw,64px);line-height:1.05}
   .bday-intro__hint{bottom:16px;font-size:11px;letter-spacing:.06em;padding:0 14px;text-align:center}
   .fly{height:4200vh}
   .sec{padding:clamp(56px,14vw,120px) 0}
@@ -468,7 +469,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <div class="hero__meta">
             <p class="hero__fullname hi" data-hi>Хабибуллин Камиль Рушатович</p>
             <p class="hero__date hi" data-hi>05.12.2006 — 05.12.2026</p>
-            <p class="hero__slogan hi" data-hi>Двадцать лет — <em>свой путь, свой характер и история, которая только набирает обороты.</em></p>
+            <p class="hero__slogan hi" data-hi>Двадцать — <em>это когда ты уже знаешь, кто ты, и только набираешь скорость.</em></p>
             <p class="hero__nick hi" data-hi>Кемл · Хабиб · Нефор</p>
             <div class="hero__actions hi" data-hi>
               <a class="btn btn--fill" href="#gallery">Залететь в галерею</a>
@@ -478,7 +479,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         </div>
       </div>
       <div class="hero__bottom">
-        <p class="hero__hint hi" data-hi>Тёплая страница про тебя: про путь, характер, людей рядом и моменты, которые греют.</p>
+        <p class="hero__hint hi" data-hi>Страница про тебя — снятая с душой, потому что ты этого заслуживаешь.</p>
         <p class="hero__scroll hi" data-hi>Листай вниз, будет красиво ↓</p>
       </div>
     </div>
@@ -506,14 +507,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="container">
         <div class="sec__label reveal">01 · Возраст</div>
         <h2 class="sec__title display reveal"><span class="split-line"><span class="i">20 лет — это...</span></span></h2>
-        <p class="sec__lead reveal" style="color:var(--gray)">Возраст, когда за спиной уже свой путь и тёплые воспоминания — а впереди ещё больше движухи, роста и хороших дней.</p>
+        <p class="sec__lead reveal" style="color:var(--gray)">Возраст, когда ты уже кое-что понял про себя — и только входишь во вкус.</p>
         <div class="intro-grid">
-          <p class="intro-copy reveal">Двадцать лет — это тёплые моменты, свои люди рядом, характер и дорога, которую ты проходишь по-своему. Работа, любимые дела и дни, наполненные смыслом — всё это часть твоей истории, живой и настоящей. Много важного уже позади, но, честно, самое крутое ещё впереди.</p>
+          <p class="intro-copy reveal">Двадцать — это когда уже есть своя история, свой стиль и люди, которым на тебя не всё равно. Работа, которая не просто работа, а дело. Дни, когда чувствуешь, что живёшь. И даже когда тяжело — знаешь, что держишь. Это возраст, когда только начинается самое интересное.</p>
           <div class="facts">
-            <article class="fact reveal"><h3 class="fact__t display">Дело</h3><p class="fact__d">Работа и ответственность, к которым он относится по-взрослому.</p></article>
-            <article class="fact reveal"><h3 class="fact__t display">Тёплые моменты</h3><p class="fact__d">Дни, наполненные смехом, спокойствием и тем особенным настроением, которое хочется беречь.</p></article>
-            <article class="fact reveal"><h3 class="fact__t display">Свет впереди</h3><p class="fact__d">Пусть каждый новый шаг приносит радость, вдохновение и добрые поводы улыбаться.</p></article>
-            <article class="fact reveal"><h3 class="fact__t display">20 лет</h3><p class="fact__d">Новая глава, полная тепла, возможностей и хороших моментов.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">Своё дело</h3><p class="fact__d">Не просто работа — ответственность, которую он несёт по-настоящему.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">Свой вкус к жизни</h3><p class="fact__d">Знает, что ему нравится, кто его люди — и не пытается быть кем-то ещё.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">Движется вперёд</h3><p class="fact__d">Не шумит, не кричит — просто делает. И это заметно.</p></article>
+            <article class="fact reveal"><h3 class="fact__t display">Честный с людьми</h3><p class="fact__d">Без игр, без масок. Такого парня ценят — и правильно делают.</p></article>
           </div>
         </div>
       </div>
@@ -855,12 +856,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="container">
         <div class="sec__label reveal" style="color:#c43b1a">02 · Характер</div>
         <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Он какой</span></span></h2>
-        <p class="sec__lead reveal gray">То, что в тебе чувствуется рядом — и за что тебя реально ценят.</p>
+        <p class="sec__lead reveal gray">Не пытались придумать — написали то, что реально видим.</p>
         <div class="rows">
-          <article class="row reveal"><span class="row__n">01</span><h3 class="row__t display">Идёт своим путём</h3><p class="row__d">Работа и своё дело — про ответственность, характер и взросление.</p></article>
-          <article class="row reveal"><span class="row__n">02</span><h3 class="row__t display">Ценит хорошие моменты</h3><p class="row__d">Умеешь ловить кайф от простых вещей, отдыха и моментов, которые потом приятно вспоминать.</p></article>
-          <article class="row reveal"><span class="row__n">03</span><h3 class="row__t display">Растёт и движется дальше</h3><p class="row__d">Шаг за шагом, без лишнего шума — но уверенно и по-своему. И это круто.</p></article>
-          <article class="row reveal"><span class="row__n">04</span><h3 class="row__t display">Остаётся собой</h3><p class="row__d">С душой, теплом и уважением к людям и делу. Такой вайб дорогого стоит.</p></article>
+          <article class="row reveal"><span class="row__n">01</span><h3 class="row__t display">Идёт своим путём</h3><p class="row__d">Без лишних слов и суеты. Просто делает то, что нужно.</p></article>
+          <article class="row reveal"><span class="row__n">02</span><h3 class="row__t display">Умеет кайфовать</h3><p class="row__d">От простого — поездки, посиделки, тихий вечер. Не обесценивает мелочи.</p></article>
+          <article class="row reveal"><span class="row__n">03</span><h3 class="row__t display">Не стоит на месте</h3><p class="row__d">Тихо, но уверенно. Оглянешься через год — и удивишься, как далеко ушёл.</p></article>
+          <article class="row reveal"><span class="row__n">04</span><h3 class="row__t display">Остаётся собой</h3><p class="row__d">Не прогибается под обстоятельства. Своя позиция, свой стиль — и всегда с уважением к людям.</p></article>
         </div>
       </div>
     </section>
@@ -870,11 +871,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="container">
         <div class="sec__label reveal">03 · Достижения</div>
         <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Есть чем гордиться</span></span></h2>
-        <p class="sec__lead reveal" style="color:var(--gray)">Важные шаги, свой путь и новая глава — есть чем гордиться, правда.</p>
+        <p class="sec__lead reveal" style="color:var(--gray)">Мы не придумывали — просто назвали вещи своими именами.</p>
         <div class="cards">
-          <article class="card reveal"><span class="card__tag">Тепло</span><h3 class="card__t display">Светлые моменты</h3><p class="card__d">Те самые маленькие и большие радости, от которых день становится теплее, а память — добрее.</p></article>
-          <article class="card reveal"><span class="card__tag">Путь</span><h3 class="card__t display">Свой характер</h3><p class="card__d">Ответственность, характер и умение держать слово — за это тебя реально уважают.</p></article>
-          <article class="card reveal"><span class="card__tag">2026</span><h3 class="card__t display">20 лет</h3><p class="card__d">Двадцатка — тёплая новая глава. Впереди ещё столько всего светлого, настоящего и твоего.</p></article>
+          <article class="card reveal"><span class="card__tag">Тепло</span><h3 class="card__t display">Настоящий человек</h3><p class="card__d">Без пафоса и лишних слов, но с характером, теплотой и пониманием, что важно.</p></article>
+          <article class="card reveal"><span class="card__tag">Путь</span><h3 class="card__t display">Держит слово</h3><p class="card__d">Сказал — сделал. Не много людей так умеют, и ты в их числе.</p></article>
+          <article class="card reveal"><span class="card__tag">2026</span><h3 class="card__t display">Двадцать</h3><p class="card__d">Это не финиш, это старт. Лучшее впереди — и мы в это по-настоящему верим.</p></article>
         </div>
       </div>
     </section>
@@ -884,13 +885,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="container">
         <div class="sec__label reveal">04 · Моменты</div>
         <h2 class="sec__title display reveal"><span class="split-line"><span class="i">Кадры и слова</span></span></h2>
-        <p class="sec__lead reveal" style="color:var(--gray)">Живые кадры и тёплые слова — моменты, в которых остаётся настроение, смех и память.</p>
+        <p class="sec__lead reveal" style="color:var(--gray)">Несколько видео, которые хотелось сохранить. Просто потому что.</p>
         <div class="media-grid">
           <article class="media-card reveal">
             <div class="media-card__text">
               <div class="media-card__tag">Видео</div>
               <h3 class="media-card__title display">Живой момент</h3>
-              <p>В движении и улыбках больше настоящего, чем в любых словах. Такие моменты хранят тепло и тот самый вайб, к которому хочется возвращаться.</p>
+              <p>Иногда одно видео передаёт больше, чем любые слова. Это как раз такой случай.</p>
             </div>
             <figure class="media-card__fig">
               <video class="reveal-video" src="images/moments-new-01.mp4" playsinline muted loop controls preload="metadata" aria-label="Видео-момент 1"></video>
@@ -899,8 +900,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <article class="media-card reveal reverse">
             <div class="media-card__text">
               <div class="media-card__tag">Видео</div>
-              <h3 class="media-card__title display">Тёплые воспоминания</h3>
-              <p>Кадры, в которых чувствуется жизнь, свет и искренние эмоции. Пусть таких тёплых моментов будет только больше — и почаще.</p>
+              <h3 class="media-card__title display">Просто живёт</h3>
+              <p>Не постановочно, не на камеру. Настоящий — и именно в этом весь кайф.</p>
             </div>
             <figure class="media-card__fig">
               <video class="reveal-video" src="images/moments-new-02.mp4" playsinline muted loop controls preload="metadata" aria-label="Видео-момент 2"></video>
@@ -909,8 +910,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <article class="media-card reveal">
             <div class="media-card__text">
               <div class="media-card__tag">Видео</div>
-              <h3 class="media-card__title display">Слова, которые остаются</h3>
-              <p>Есть моменты, которые говорят сами за себя — о характере, настроении и времени, которое хочется беречь. Короче, это про тебя и твой вайб.</p>
+              <h3 class="media-card__title display">Это про него</h3>
+              <p>Смотришь — и всё понятно. Характер, настроение, атмосфера. Вот он, Камиль.</p>
             </div>
             <figure class="media-card__fig">
               <video class="reveal-video" src="images/moments-new-03.mp4" playsinline muted loop controls preload="metadata" aria-label="Видео-момент 3"></video>
@@ -932,7 +933,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             <div class="tl-year__num display">2024</div>
             <div class="tl-year__meta">
               <h3 class="tl-year__title display">День рождения · 2024</h3>
-              <p class="tl-year__sub">Живые эмоции, улыбки и кадры того самого дня — чистый кайф вспоминать.</p>
+              <p class="tl-year__sub">День рождения 2024 — было хорошо, это точно.</p>
             </div>
           </div>
           <div class="tl-grid tl-grid--2024">
@@ -969,7 +970,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             <div class="tl-year__num display">2025</div>
             <div class="tl-year__meta">
               <h3 class="tl-year__title display">День рождения · 2025</h3>
-              <p class="tl-year__sub">Яркие кадры, настроение и тёплые моменты — всё, как надо.</p>
+              <p class="tl-year__sub">День рождения 2025 — кадры, которые хочется пересматривать.</p>
             </div>
           </div>
           <div class="tl-grid tl-grid--2025">
@@ -993,7 +994,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             <div class="tl-year__num display glitch" data-text="2026">2026</div>
             <div class="tl-year__meta">
               <h3 class="tl-year__title display glitch glitch--sm" data-text="Секретная глава">Секретная глава</h3>
-              <p class="tl-year__sub">Тут пока секретный уровень. Но чувствуется — будет мощно.</p>
+              <p class="tl-year__sub">2026 — ещё пишется. Но уже чувствуется, что будет круто.</p>
             </div>
           </div>
           <div class="tl-secret tl-secret--glitch reveal" aria-label="Секрет 2026">
@@ -1007,7 +1008,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             <div class="tl-secret__inner">
               <div class="tl-secret__year display glitch glitch--sm" data-text="2026">2026</div>
               <div class="tl-secret__q display glitch" data-text="???">???</div>
-              <p class="tl-secret__text">Секретная глава ещё пишется. Новые люди, смех, движ и истории — всё впереди, и это будет круто.</p>
+              <p class="tl-secret__text">Эта глава ещё открыта. Что будет — узнаешь сам. Главное, что ты в неё заходишь с хорошим настроением.</p>
               <div class="tl-secret__hint"><span class="glitch" data-text="скоро откроется">скоро откроется</span></div>
             </div>
           </div>
@@ -1025,8 +1026,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             <h2 class="sec__title display reveal" style="font-size:clamp(44px,6vw,110px)"><span class="split-line"><span class="i">С 20-летием,</span></span><span class="split-line"><span class="i">Камиль, браза!</span></span></h2>
           </div>
           <div class="wish__text reveal">
-            <p>Камиль, с двадцаткой тебя! Пусть этот год принесёт тебе много тепла, спокойствия и уверенности в себе. Пусть рядом будут свои люди, будет повод улыбаться почаще и всегда найдётся сила двигаться к тому, что тебе по-настоящему важно.</p>
-            <p>Желаем тебе лёгких дней, добрых людей вокруг, движухи в кайф и моментов, от которых на душе тепло. Оставайся таким же настоящим — с днём рождения, брат!</p>
+            <p>Камиль, с двадцаткой! Пусть этот год будет таким, каким ты его заслуживаешь — с людьми, которые тебя понимают, делами, в которых ты горишь, и временем, которое хочется прожить в полную силу.</p>
+            <p>Желаем лёгкости в трудном, кайфа в простом и людей рядом, с которыми хочется быть. Оставайся собой — это твоя самая крутая черта. С днём рождения!</p>
             <p class="wish__sign">— твои люди</p>
           </div>
         </div>
@@ -1050,8 +1051,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <span class="fin-line reveal"><span class="fin-word">И</span> <span class="fin-word fin-word--o">ВИДЕО</span></span>
         </h2>
         <div class="finale__text reveal">
-          <p>Многое осталось за фотками и видео — смех до утра, разговоры по душам, мелочи и моменты, которые не влезут ни в одну ленту. И в этом весь кайф: самое настоящее живёт не только в кадрах, а в людях и ощущениях рядом.</p>
-          <p>С днём рождения! С 20-летием тебя — пусть впереди будет море тепла, движухи в кайф, своих людей рядом и поводов улыбаться каждый день. Ты реально красава, и всё самое лучшее у тебя ещё только начинается.</p>
+          <p>Эти фотки и видео — только часть истории. Остальное осталось там, где оно и должно быть: в памяти, в смехе, в тех разговорах, которые не выкладывают в сторис.</p>
+          <p>С днём рождения, Камиль. Двадцать лет — это хорошо. Ты хорош. И дальше будет ещё лучше — мы в этом уверены.</p>
         </div>
         <div class="finale__actions reveal">
           <button class="secret-btn" id="secret-open" type="button" aria-haspopup="dialog" aria-controls="secret-modal">
@@ -1089,7 +1090,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="secret-gate" id="secret-gate">
         <div class="secret-gate__tag">Секретный файл</div>
         <h3 class="secret-gate__title display">Вход только для своих</h3>
-        <p class="secret-gate__text">Введи пароль — дата рождения Камиля (ддммгггг), и откроется сюрприз.</p>
+        <p class="secret-gate__text">Знаешь дату рождения Камиля? Введи в формате ддммгггг — и откроется кое-что особенное.</p>
         <form class="secret-form" id="secret-form" autocomplete="off">
           <label class="secret-form__label" for="secret-pass">Пароль</label>
           <div class="secret-form__row">
@@ -1103,7 +1104,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <div class="secret-content__head">
           <div class="secret-content__tag">Доступ открыт</div>
           <h3 class="secret-content__title display">Секретное видео</h3>
-          <p class="secret-content__text">Этот момент — только для своих. С днём рождения!</p>
+          <p class="secret-content__text">Это для своих. Смотри и никому не говори :)</p>
         </div>
         <div class="secret-video-wrap">
           <video class="secret-video" id="secret-video" controls playsinline preload="metadata">
@@ -1193,9 +1194,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       }
       var tl = gsap.timeline();
       var chars = document.querySelectorAll('.hero__name .ch');
-      tl.to(chars, { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.7, ease: 'power3.out', stagger: 0.06 });
+      tl.to(chars, { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.75, ease: 'power4.out', stagger: 0.055 });
       tl.to('.hero__badge.hi', { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.8, ease: 'power2.out' }, '-=0.35');
-      tl.to('[data-hi].hi:not(.hero__badge)', { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.8, ease: 'power2.out', stagger: 0.08 }, '-=0.5');
+      tl.to('[data-hi].hi:not(.hero__badge)', { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.75, ease: 'power2.out', stagger: 0.07 }, '-=0.5');
     }
 
     function startSite() {
@@ -1324,7 +1325,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       var lenis = null;
       if (typeof Lenis !== 'undefined') {
         try {
-          lenis = new Lenis({ duration: 1.05, smoothWheel: true, smoothTouch: false, syncTouch: false });
+          lenis = new Lenis({ duration: 1.1, smoothWheel: true, smoothTouch: false, syncTouch: false });
           lenis.on('scroll', ScrollTrigger.update);
           gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
           gsap.ticker.lagSmoothing(0);
@@ -1350,8 +1351,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       // Generic reveals
       gsap.utils.toArray('.reveal').forEach(function (el) {
         gsap.to(el, {
-          opacity: 1, y: 0, filter: 'blur(0px)', duration: 1, ease: 'power3.out',
-          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+          opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.9, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 86%', toggleActions: 'play none none none' }
         });
       });
 
@@ -1360,8 +1361,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         var inner = el.querySelector('.i');
         if (!inner) return;
         gsap.to(inner, {
-          y: 0, duration: 1, ease: 'power3.out',
-          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+          y: 0, duration: 0.85, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 86%', toggleActions: 'play none none none' }
         });
       });
 
@@ -1497,8 +1498,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
       // Stagger cards/rows/facts a bit
       gsap.utils.toArray('.cards .card, .rows .row, .facts .fact').forEach(function (el) {
-        gsap.fromTo(el, { opacity: 0, y: 40, filter: 'blur(8px)' }, {
-          opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.9, ease: 'power2.out',
+        gsap.fromTo(el, { opacity: 0, y: 28, filter: 'blur(6px)' }, {
+          opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.8, ease: 'power2.out',
           scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' }
         });
       });
@@ -1720,8 +1721,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       lines.forEach(function(line, i){
         var words = line.querySelectorAll('.fin-word');
         gsap.fromTo(words,
-          { yPercent: 120, rotateX: -40, autoAlpha: 0, filter: 'blur(10px)' },
-          { yPercent: 0, rotateX: 0, autoAlpha: 1, filter: 'blur(0px)', duration: 1.1, ease: 'power4.out', stagger: 0.08,
+          { yPercent: 110, rotateX: -30, autoAlpha: 0, filter: 'blur(8px)' },
+          { yPercent: 0, rotateX: 0, autoAlpha: 1, filter: 'blur(0px)', duration: 1.0, ease: 'power4.out', stagger: 0.07,
             scrollTrigger: { trigger: line, start: 'top 88%', toggleActions: 'play none none none' }
           }
         );
@@ -1781,12 +1782,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         e.preventDefault();
         var val = (pass && pass.value || '').replace(/\D/g,'');
         if (val === '05122006' || val === '5122006') {
-          setMsg('Красавчик, доступ открыт!', true);
+          setMsg('Всё правильно — заходи!', true);
           if (gate) gate.hidden = true;
           if (content) content.hidden = false;
           window.setTimeout(function(){ if (video) { try{ var p = video.play(); if (p && p.catch) p.catch(function(){}); }catch(err){} } }, 150);
         } else {
-          setMsg('Пароль не тот, брат. Подсказка: дата рождения (ддммгггг).');
+          setMsg('Не то. Подсказка: дата рождения Камиля в формате ддммгггг.');
           modal.classList.remove('shake'); void modal.offsetWidth; modal.classList.add('shake');
           if (pass) { pass.focus(); pass.select(); }
         }
